@@ -19,5 +19,5 @@
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
     * [Testing intro](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
-        * ???
+        * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
