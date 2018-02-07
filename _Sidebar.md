@@ -7,3 +7,5 @@
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
+* Development process and guidelines
+    * bufeiuf
