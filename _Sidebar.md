@@ -8,12 +8,12 @@
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
 * Development process and guidelines
     * Sprints
-        * [sprint 0](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
-        * [sprint 1](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-1)
-        * [sprint 2](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
-        * [sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
-        * [sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
-        * [sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
+        * [Sprint 0](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
+        * [Sprint 1](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-1)
+        * [Sprint 2](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
+        * [Sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
+        * [Sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
+        * [Sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
     * [How to]()
     * [Testing]()
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
