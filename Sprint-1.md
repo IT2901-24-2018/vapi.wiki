@@ -1,5 +1,5 @@
 ### Sprint Duration: 
-26. feb - 18. march
+12. feb - 25. feb
 
 ### Sprint Goal:
 
