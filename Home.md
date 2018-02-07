@@ -31,7 +31,7 @@ After a discussion with the customer, we have reduced the task to:
 * Crowdsourced feedback 
 * Login functionalities
 * Admin functionalities
-* GPU features 
+* GPS features 
 
 
 
