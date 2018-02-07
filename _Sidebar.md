@@ -7,5 +7,10 @@
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
 * Development process and guidelines
-    * sprints
+    * Sprints
+        1. 12.feb - 25.feb
+        2. 26.feb - 18.march
+        3. 4.april - 15.april
+        4. 16.april - 29.april
+        5. 30.april - 13.may
     * How to bugs
