@@ -1,4 +1,7 @@
 Lets write some stuff here about how and why we use Github projects instead of Trello/Jira etc.
+***
+
+We would like to try out Github projects in this project due to integration with Github Issues that we would use anyway, and to reduce the amount of different systems to manage in the process. Project Boards gives the same functions as Trello while being in the same system.
 
 _________
 ## Our Sprint Project Boards has seven columns to manage how far in the production process our tasks are.
