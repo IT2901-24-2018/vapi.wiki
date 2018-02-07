@@ -20,6 +20,9 @@ andre IoT-enheter kan også være en del av en slik løsning. Kamera eller
 annet utstyr kan settes opp langs traseer eller knutepunkt. Værdata kan
 gjerne inkorporeres."
 
+### Here it is again, but in Anglash:
+> 
+
 This should be a description of the project.
 
 
