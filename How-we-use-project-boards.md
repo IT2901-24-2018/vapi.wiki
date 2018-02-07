@@ -1,0 +1,1 @@
+Lets write some stuff here about how and why we use Github projects instead of Trello/Jira etc.
