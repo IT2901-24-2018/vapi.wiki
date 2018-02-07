@@ -3,6 +3,7 @@
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
 * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
+* [Customer clarifications]()
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
