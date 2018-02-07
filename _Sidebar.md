@@ -16,5 +16,5 @@
         * [sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
     * [How to]()
     * [Testing]()
-    * [Project boards]()
+    * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
     * [Bugs]()
