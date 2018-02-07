@@ -15,4 +15,6 @@
         * [sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
         * [sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
     * How to 
+    * Testing
+    * Project Boarfs
     * Bugs
