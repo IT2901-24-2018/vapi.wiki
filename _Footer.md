@@ -1,1 +1,1 @@
-Hello this is a footer
+![Forum Signature](http://i.imgur.com/0nyYOAH.png)
