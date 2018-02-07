@@ -14,6 +14,7 @@
         * [Sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
         * [Sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
         * [Sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
-    * [How to bugs]()
+    * [How to document bugs](https://github.com/IT2901-24-2018/bit24/wiki/How-to-document-bugs)
     * [Testing]()
+        * things
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
