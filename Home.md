@@ -20,9 +20,18 @@ andre IoT-enheter kan også være en del av en slik løsning. Kamera eller
 annet utstyr kan settes opp langs traseer eller knutepunkt. Værdata kan
 gjerne inkorporeres."
 
-### Here it is again, but in Anglash:
-> 
+### Here is our interpretation in english:
+> Development of a crowdsourced solution for the condition of walkways and bike roads. Using GPU data from plow trucks of different sizes, sweeper trucks, etc. the solution should gather data from walkways and bike roads. The data is intended to be shared with a user base through a web based map solution and/or an app where the user can see if for example plowing has been performed on the given road. This can be seen in combination with a crowdsourced solution where the users can share information about road segments, for example an app where the user can give feedback on good or bad conditions on a given road segment. Additionally, simple and cheap technology can be used to equip tools which do not yet have the ability to send their position. For example smaller plow trucks, bikes, sweeping trucks etc. could be equipped as such. The intent is to give travelers high quality information about their travel route, and through this increase amount of bikers and walkers throughout the year. Cameras or other equipment can be set up on alignments and points of conjunction. Weather data can be incorporated as well. 
 
-This should be a description of the project.
+### Adjustments: 
+Not everything in this task can be implemented by us. Realistically, according to the customer, creation and implementation of hardware is going to take at least a year, and is outside of our field of work. Therefore, we choose to focus on the software part of the task. 
+After a discussion with the customer, we have reduced the task to: 
+* A web application 
+* A map with color coded roads based on their condition(data given from companies such as Mowic, Zeekit)
+* Crowdsourced feedback 
+* Login functionalities
+* Admin functionalities
+* GPU features 
+
 
 
