@@ -8,10 +8,10 @@
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
 * Development process and guidelines
     * Sprints
-        * 12.feb - 25.feb
-        * 26.feb - 18.march
-        * 4.april - 15.april
-        * 16.april - 29.april
-        * 30.april - 13.may
+        * [sprint 0](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
+        * [sprint 1](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-1)
+        * [sprint 2](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
+        * [sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
+        * [sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
     * How to 
     * Bugs
