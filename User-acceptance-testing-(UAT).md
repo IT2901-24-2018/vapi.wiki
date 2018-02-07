@@ -36,4 +36,5 @@ UAT stories/tasks should be started during regular sprints. UAT testing tasks sh
 
 
 Source:
-https://www.scrumalliance.org/community/articles/2013/july/an-agile-process-for-user-acceptance-testing
+- https://www.scrumalliance.org/community/articles/2013/july/an-agile-process-for-user-acceptance-testing
+- https://www.scrum.org/forum/scrum-forum/13959/user-testing-part-sprint-or-not
