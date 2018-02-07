@@ -1,5 +1,3 @@
-
-***
 ## Description of our project boards
 
 We would like to try out Github projects in this project due to integration with Github Issues that we would use anyway, and to reduce the amount of different systems to manage in the process. Project Boards gives the same functions as Trello while being in the same system.
