@@ -27,6 +27,7 @@ gjerne inkorporeres."
 Not everything in this task can be implemented by us. Realistically, according to the customer, creation and implementation of hardware is going to take at least a year, and is outside of our field of work. Therefore, we choose to focus on the software part of the task. 
 After a discussion with the customer, we have reduced the task to: 
 * A web application 
+* Weather integration
 * A map with color coded roads based on their condition(data given from companies such as Mowic, Zeekit)
 * Crowdsourced feedback 
 * Login functionalities
