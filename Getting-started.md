@@ -1,0 +1,1 @@
+This should contain information about how to set up the project 
