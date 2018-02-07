@@ -1,0 +1,1 @@
+Explanation of the best practice to document bugs. 
