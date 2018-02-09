@@ -4,6 +4,9 @@
 ### What is it?
 - User acceptance testing is a process that obtains confirmation that a system meets mutually agreed-upon requirements. The UAT acts as a verification of the required business function and proper functioning of the system, emulating real-world usage conditions on behalf of customers. 
 
+### General guidelines:
+Test early. Make a paper prototype and test it with the customer ASAP. Always test on real users and never on yourself. That includes people working on the project, people paying for the project or otherwise involved. Give the user relevant tasks. 
+
 Example of a UAT user story: 
 
 - As a product owner or a SME, I want to ensure that the code developed for this release performs the required business function defined by the user stories and acceptance criteria, so that I can ensure that the released software meets user requirements.
@@ -37,3 +40,4 @@ UAT stories/tasks should be started during regular sprints. UAT testing tasks sh
 Source:
 - https://www.scrumalliance.org/community/articles/2013/july/an-agile-process-for-user-acceptance-testing
 - https://www.scrum.org/forum/scrum-forum/13959/user-testing-part-sprint-or-not
+- https://blogg.kantega.no/content/1351/Fem-rad-for-gjennomforing-av-brukertest
