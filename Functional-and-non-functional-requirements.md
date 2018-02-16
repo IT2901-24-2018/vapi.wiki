@@ -18,6 +18,22 @@ Our solution should fulfill both the functional and non-functional requirements 
 ||21|As a user, I want to be able to report crude and inappropriate user feedback.|
 ||17|As a user, I would like to give feedback an importance rating |
 ||7|As a user, I would like to comment on feedback from other users.|
-||||
-||||
-||||
+|5|13|As a user, I would like to view user feedback as a heatmap, to intuitively see where users report that road conditions are consistently poor.|
+||16|As a user, I would like to get information about my favorite roads as notifications and/or daily digests.|
+||18|As a user, I would like to adjust the feed of notifications I receive.|
+||10|As a user I would like to filter roads based on my means of transportation.|
+
+### Non-functional requirements 
+| NFR #         | Description   |
+|:-------------:|-------------|
+| 1      | Use the design guidelines from the customer, staying consistent and giving it an SVV identity |
+| 2      | Access from both computers and phones. This could be realized by implementing it as a website. |
+| 3 | The resulting system should be easy to maintain and develop since it could continue development after the  end of our project. Therefore code should be commented and documented thoroughly.|
+|4|The solution should be scalable for availability and uptime. |
+|5|The solution should be based on renowned standards and technologies that are easy to document and use.|
+|6|The solution should implement already developed architecture/software components where we see fit. |
+|7|The solution should satisfy ["Forskrift om universell utforming av IKT-systemer"](https://lovdata.no/dokument/SF/forskrift/2013-06-21-732)|
+|8|The solution should have an acceptable responsiveness |
+|9|The solutions should be easily recovered and/or restarted if struck by error|
+|10|The solution should have a uniform technological foundation for all developers involved. |
+|11|The solution should strive for an availability of 99%. |
