@@ -1,4 +1,4 @@
-General introduction to our testing methodologies.
+### General introduction to our testing methodologies.
 
 As we are using React in our frontend development, we will be using Jest for testing the components. Jest is a Node-based runner. This means that the tests always run in a Node environment and not in a real browser. This lets us enable fast iteration speed and prevent flakiness.
 
