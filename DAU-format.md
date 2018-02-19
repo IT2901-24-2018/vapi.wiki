@@ -18,7 +18,7 @@ The .geojson files are structured like this:
 		* from_vegref
 		* to_vegref
 		* id
-		* the_geom 
+		* the_geom (SRID=xxxxx;LINESTRING(x y,x y,x y))
 		* name
 		* descriptio
 		* timestamp
