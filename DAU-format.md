@@ -7,7 +7,7 @@ The .geojson files are structured like this:
 * crs (defines the format?)
     * type = name
     * properties 
-* features
+* features (list)
 	* type = Feature
 	* properties 
 		* time (the point in time the data point was sent in)
