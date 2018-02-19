@@ -43,6 +43,6 @@ The .geojson files are structured like this:
 		* Icon_2
 	* Geometry
 		* type = Linestring (a collection of coordinates mapping the route driven)
-		* Coordinates (start and end coordinates)
+		* Coordinates (2d list, start and end coordinates)
 
 So in order to acces a datapoint in the geojson file, write for example dataSubset.features.properties.time  
