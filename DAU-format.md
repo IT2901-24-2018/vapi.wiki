@@ -1,4 +1,4 @@
-We get the DAU format delivered in a .geojson format. 
+Currently, the DAU files are delivered in .geojson format. 
 
 The .geojson files are structured like this: 
 
