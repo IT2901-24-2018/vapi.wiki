@@ -20,7 +20,7 @@ Typing npm test will open up an interface for you in the command line. Here Jest
 
 By default, when you run npm test, Jest will only run the tests related to files changed since the last commit. This is an optimization designed to make your tests run fast regardless of how many tests you have. However it assumes that you don’t often commit the code that doesn’t pass the tests.
 
-###Coverage reporting: 
+### Coverage reporting: 
 Jest has an integrated coverage reporter that works well with ES6 and requires no configuration.
 Run npm test -- --coverage (note extra -- in the middle) to include a coverage report.
 
