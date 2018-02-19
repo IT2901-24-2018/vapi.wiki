@@ -1,0 +1,48 @@
+We get the DAU format delivered in a .geojson format. 
+
+The .geojson files are structured like this: 
+
+* type
+* features
+	* Feature
+	* properties 
+		* time (the point in time the data point was sent in)
+		* startlat 
+		* startlong
+		* endlat
+		* endlong
+		* torrsprederaktiv (either null, or f)
+		* progaktiv (either null, or f)
+		* vatsprederaktiv (either null, or f)
+		* materialtype_kode 
+		* from_vegref
+		* to_vegref
+		* id
+		* the_geom 
+		* name
+		* descriptio
+		* timestamp
+		* begin
+		* end
+		* altitudemo
+		* tessellate
+		* extrude
+		* visibility
+		* draworder
+		* icon
+		* name_2
+		* descript_2
+		* timestam_2
+		* begin_2
+		* end_2
+		* altitude_2
+		* tessella_2
+		* extrude_2
+		* visibili_2
+		* draworde_2
+		* Icon_2
+	* Geometry
+		* Linestring (a collection of coordinates mapping the route driven)
+		* Coordinates (start and end coordinates)
+
+So in order to acces a datapoint in the geojson file, write for example dataSubset.features.properties.time  
