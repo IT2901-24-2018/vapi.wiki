@@ -3,8 +3,12 @@ Currently, the DAU files are delivered in .geojson format.
 The .geojson files are structured like this: 
 
 * type
+* name
+* crs (defines the format?)
+    * type = name
+    * properties 
 * features
-	* Feature
+	* type = Feature
 	* properties 
 		* time (the point in time the data point was sent in)
 		* startlat 
