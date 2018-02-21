@@ -16,7 +16,7 @@ The .geojson files are structured like this:
 		* endlat
 		* endlong
 		* torrsprederaktiv (either null, f, or t)
-		* progaktiv (either null, f, or t)
+		* plogaktiv (either null, f, or t)
 		* vatsprederaktiv (either null, f, or t)
 		* materialtype_kode 
 		* from_vegref
