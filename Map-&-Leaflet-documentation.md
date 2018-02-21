@@ -48,6 +48,6 @@ This projection handles coordinates in UTM-zone 33.
 
 Developers have to match the chosen map with projection zone so coordinates match between map and reality.
 
-### Set up
+### How we set up the map
 
 ### Tips & Tricks
