@@ -4,6 +4,7 @@
 * Leading open-source library for interactive map applications
 * Has all the mapping features most developers ever need. [List of features](http://leafletjs.com./index.html#features)
 * Includes a lot of [plugins](http://leafletjs.com/plugins.html).
+* Includes [layers](http://leafletjs.com/reference-1.3.0.html) such as [polyline](http://leafletjs.com/reference-1.3.0.html#polyline) and [markers](http://leafletjs.com/reference-1.3.0.html#marker)
 * Can use most tile layers for map, our tile layer linked below:
 
 `http://m{s}.nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer/tile/{z}/{y}/{x}`
