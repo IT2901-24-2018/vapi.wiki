@@ -47,3 +47,7 @@ This projection handles coordinates in UTM-zone 33.
 `module.exports = new Proj.CRS('EPSG:25833', '+proj=utm +zone=33 +ellps=GRS80 +units=m +no_defs ', options);`
 
 Developers have to match the chosen map with projection zone so coordinates match between map and reality.
+
+### Set up
+
+### Tips & Tricks
