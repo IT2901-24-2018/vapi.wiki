@@ -17,8 +17,8 @@ This projection handles coordinates in UTM-zone 33.
 
 `const Proj = require('proj4leaflet');`
 
-`// from https://nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer?request=GetCapabilities`
-`const options = {
+`// from https://nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer?request=GetCapabilities
+const options = {
   origin: [-2500000.0, 9045984.0],
   resolutions: [
     21674.7100160867,
@@ -40,6 +40,5 @@ This projection handles coordinates in UTM-zone 33.
     0.33072982812632296,
     0.16536491406316148
   ]
-};`
-
-`module.exports = new Proj.CRS('EPSG:25833', '+proj=utm +zone=33 +ellps=GRS80 +units=m +no_defs ', options);`
+};
+module.exports = new Proj.CRS('EPSG:25833', '+proj=utm +zone=33 +ellps=GRS80 +units=m +no_defs ', options);`
