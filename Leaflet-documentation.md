@@ -13,7 +13,7 @@ This layer should provide a map that looks like [this](https://www.vegvesen.no/v
 Use a projection from **proj4leaflet** to match our GPS-coordinates, here's a [guide](https://kartena.github.io/Proj4Leaflet/) for proj4leaflet
 
 SVVs projection:
-`const Proj = require('proj4leaflet');
+`const Proj = require('proj4leaflet');`
 
 // from https://nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer?request=GetCapabilities
 const options = {
@@ -40,4 +40,4 @@ const options = {
   ]
 };
 
-module.exports = new Proj.CRS('EPSG:25833', '+proj=utm +zone=33 +ellps=GRS80 +units=m +no_defs ', options);`
+`module.exports = new Proj.CRS('EPSG:25833', '+proj=utm +zone=33 +ellps=GRS80 +units=m +no_defs ', options);`
