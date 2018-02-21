@@ -40,3 +40,4 @@ Et vegobjekt har vegreferanse, for eksempel Europaveg 6, E6, som er en administr
 
 
 https://www.vegvesen.no/nvdb/apidokumentasjon/#/get/vegobjekter 
+http://api.vegdata.no/verdi/vegreferanse.html
