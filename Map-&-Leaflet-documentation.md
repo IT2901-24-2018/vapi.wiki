@@ -13,7 +13,7 @@ This layer should provide a map that looks like [this](https://www.vegvesen.no/v
 
 >Use a projection from **proj4leaflet** to match our GPS-coordinates, here's a [guide](https://kartena.github.io/Proj4Leaflet/) on how to use proj4leaflet.<
 
-Use [React-leaflet] (https://react-leaflet.js.org/) for react documentation and implementation. Might be worth looking into this [guide](https://www.azavea.com/blog/2016/12/05/getting-started-with-react-and-leaflet/) as well.
+Use [React-leaflet](https://react-leaflet.js.org/) for react documentation and implementation. Might be worth looking into this [guide](https://www.azavea.com/blog/2016/12/05/getting-started-with-react-and-leaflet/) as well.
 
 To install leaflet in your project dependancies run this in your project folder
 
