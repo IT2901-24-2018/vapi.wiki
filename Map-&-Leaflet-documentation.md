@@ -14,10 +14,10 @@ This layer should provide a map that looks like [this](https://www.vegvesen.no/v
 Use a projection from **proj4leaflet** to match our GPS-coordinates, here's a [guide](https://kartena.github.io/Proj4Leaflet/) on how to use proj4leaflet.
 
 To install leaflet in your project dependancies run this in your project folder
-'
-cd frontend
+
+`cd frontend
 yarn add leaflet
-'
+`
 ### SVVs projection:
 This projection handles coordinates in UTM-zone 33.
 
