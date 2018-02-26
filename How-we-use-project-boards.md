@@ -21,5 +21,5 @@ We will have certain tasks that aren't related to any user stories, and these wo
    * QA Should not be done by the same member that did the task itself.
    * QA should not take more than a few minutes, as it only requires a different team member to poke at the task in question.
    * The team member doing QA should move task to "Done" and close the issue afterwards.
-5. Blocked: Tasks that for whatever reason can't be actively worked on. Could be due to dependencies on other tasks.
+5. Blocked: Tasks that for whatever reason cannot be actively worked on. Could be due to dependencies on other tasks.
 6. Done: Tasks that are complete and ready for production. They've been through QA and are for all intents and purposes complete. 
