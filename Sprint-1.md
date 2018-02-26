@@ -20,11 +20,11 @@ No official demo held this sprint, however we showed the customer an example pag
 
 * We want to improve the overhead by shortening recap meetings. Set time restraint - 1 min per person
 * Recap every lunch
- * Main purpose is making sure people are making progress
- * We want to improve labeling of tasks by having a guide/how-to in the wiki to make sure everyone are on the same page
+  * Main purpose is making sure people are making progress
+  * We want to improve labeling of tasks by having a guide/how-to in the wiki to make sure everyone are on the same page
 * More in depth planning of tasks, check project board more often
-* Split up into more tasks
-* Use checklist on tasks 
+  * Split up into more tasks
+  * Use checklist on tasks 
 * We want to improve planning and system design by being better to take time off and design our solution before we start coding 
 * Keep track of neighbor
 * Be more strict with the customer. Explain in greater detail what we expect from them. 
