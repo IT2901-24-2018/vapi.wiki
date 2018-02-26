@@ -11,3 +11,5 @@ In our google drive we have a timesheet monitoring how many hours we have spent 
 * In the field "Antall timer" you should include how many hours spent working
 * In the other field, "Hva er gjort?"` which tasks you have worked on and if you met any problems our found out something new.
 * Documentation can be done in Norwegian or English.
+
+Link to [spreadshit](https://docs.google.com/spreadsheets/d/1s-B4UeqnOjHQtvc29SAkiMdBSI2pFGG3VAT7SXWtskk/)
