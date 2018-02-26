@@ -6,5 +6,7 @@ In our google drive we have a timesheet monitoring how many hours we have spent 
 
 ### How to document what you are doing
 * Write which date you were working in the column "Date". One date for every row.
-* Choose the field byt the formula [Date worked] * [Your name]
-* In the field you should include how many hours spent, which tasks you have worked on and if you met any problems our found out something new.
+* Choose the fields by the formula [Date worked] * [Your name]
+* In the field "Antall timer" you should include how many hours spent working
+* In the other field, "Hva er gjort?"` which tasks you have worked on and if you met any problems our found out something new.
+* Documentation can be done in Norwegian or English.
