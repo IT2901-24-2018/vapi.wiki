@@ -1,5 +1,10 @@
 ## Participants of the group should participate even when they are absent from the scheduled work hours
 
-### How to document what you are doing
+### Introduction to our timesheet
 
-In our google drive we have a timesheet monitoring how many hours we have spent in this project. In the second sheet at the bottom of the window we have a secondary sheet with a timetable where we plot in hours that were worked on while absent. Field should include hours spent, which tasks you have worked on and if you met any problems our found out something new.
+In our google drive we have a timesheet monitoring how many hours we have spent in this project. In the second sheet at the bottom of the window we have a secondary sheet with a timetable where we plot in hours that were worked on while absent. 
+
+### How to document what you are doing
+* Write which date you were working in the column "Date". One date for every row.
+* Choose the field byt the formula [Date worked] * [Your name]
+* In the field you should include how many hours spent, which tasks you have worked on and if you met any problems our found out something new.
