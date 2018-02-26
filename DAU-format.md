@@ -1,3 +1,5 @@
+**TODO: explain why we extract the data we do, why we change the format of some of the lists. Right now we are just guessing what we might need. We have also found out that the vegrefs are wrong because they're referring to paperwork and not the actual road IDs. A road with ID 10 can be 67 tomorrow because of changes in the paper work **
+
 Currently, the DAU files are delivered in .geojson format. 
 
 The .geojson files are structured like this: 
@@ -50,5 +52,3 @@ The .geojson files are structured like this:
 		* Coordinates (2d list, start and end coordinates)
 
 So in order to acces a datapoint in the geojson file, write for example dataSubset.features.properties.time  
-
-TODO: explain why we extract the data we do, why we change the format of some of the lists. Right now we are just guessing what we might need. We have also found out that the vegrefs are wrong because they're referring to paperwork and not the actual road IDs. A road with ID 10 can be 67 tomorrow because of changes in the paper work 
