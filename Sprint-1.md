@@ -42,4 +42,4 @@ No official demo held this sprint, however we showed the customer an example pag
 
 
 ### Additional notes: 
-No user stories finished, pushed down to Sprint 2. Re-estimating releaseplan based on the delayed tasks.
+No user stories finished, pushed down to Sprint 2. Re-estimating [releaseplan](https://docs.google.com/spreadsheets/d/1ld8oIHslK9KT29kc6RieFAEF1uWYKToZBpk95Nle2zY/edit#gid=0) based on the delayed tasks.
