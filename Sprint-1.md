@@ -3,12 +3,40 @@
 
 ### Sprint Goal:
 The goal is to have a website with a map
+* We did not reach this goal
 
 ### Sprint Planning: 
 We made tasks for the stories 12/2/2018
 
 ### Sprint Demo:
+No official demo held this sprint, however we showed the customer an example page we had made. This resulted in changig which map we will use due to cost.
 
 ### Sprint Retrospective: 
+* A lot of sickness
+* A lot of report work and remnants of sprint 0
+* Data confusion
+* Tutorials
+* Map switching
+
+* We want to improve the overhead by shortening recap meetings. Set time restraint - 1 min per person
+* Recap every lunch
+* * Main purpose is making sure people are making progress
+* * We want to improve labeling of tasks by having a guide/how-to in the wiki to make sure everyone are on the same page
+* More in depth planning of tasks, check project board more often
+* Split up into more tasks
+* Use checklist on tasks 
+* We want to improve planning and system design by being better to take time off and design our solution before we start coding 
+* Keep track of neighbor
+* Be more strict with the customer. Explain in greater detail what we expect from them. 
+* Be more active on the wiki, regarding both writing and reading about the project. Includes writing things in the wiki when learning something new, or doing something technical
+* Communicate better the status of the project (to the customer)
+
+General improvements
+* Look at project board more often
+* When we take on tasks, actually plan out how the assignees will handle it
+* Keep track of neighbour and whip each other into shape
+* More strict customer relation, make it clearer what we expect from them
+* Be more active on the wiki, writing new knowledge and the likes. 
+
 
 ### Additional notes: 
