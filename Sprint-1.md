@@ -40,6 +40,7 @@ No official demo held this sprint, however we showed the customer an example pag
 4. More strict customer relation, make it clearer what we expect from them
 5. Be more active on the wiki, writing new knowledge and the likes. 
 
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t35.0-12/s2048x2048/28555386_1600500840068827_1527347128_o.jpg?oh=0059713ff50d82ef01948f64230b47b5&oe=5A95F2B8)
 
 ### Additional notes: 
 No user stories finished, pushed down to Sprint 2. Re-estimating [releaseplan](https://docs.google.com/spreadsheets/d/1ld8oIHslK9KT29kc6RieFAEF1uWYKToZBpk95Nle2zY/edit#gid=0) based on the delayed tasks.
