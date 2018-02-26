@@ -9,7 +9,7 @@ The goal is to have a website with a map
 We made tasks for the stories 12/2/2018
 
 ### Sprint Demo:
-No official demo held this sprint, however we showed the customer an example page we had made. This resulted in changig which map we will use due to cost.
+No official demo held this sprint, however we showed the customer an example page we had made. This resulted in changing which map we will use due to cost.
 
 ### Sprint Retrospective: 
 **Short summary**
