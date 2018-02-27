@@ -42,7 +42,9 @@ No official demo held this sprint, however we showed the customer an example pag
 
 **What were happy about**
 * Good moral in group, no absence due to shitty excuses
-* 
+* Great communication in group
+* Good technical set up for further development
+* Great work with preliminary report
 
 ![](https://scontent-arn2-1.xx.fbcdn.net/v/t35.0-12/s2048x2048/28555386_1600500840068827_1527347128_o.jpg?oh=0059713ff50d82ef01948f64230b47b5&oe=5A95F2B8)
 
