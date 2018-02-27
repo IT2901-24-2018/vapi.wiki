@@ -40,7 +40,7 @@ No official demo held this sprint, however we showed the customer an example pag
 4. More strict customer relation, make it clearer what we expect from them
 5. Be more active on the wiki, writing new knowledge and the likes. 
 
-**What were happy about**
+**What we are happy about**
 * Good moral in group, no absence due to shitty excuses
 * Great communication in group
 * Good technical set up for further development
