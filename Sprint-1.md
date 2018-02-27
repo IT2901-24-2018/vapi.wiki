@@ -15,7 +15,7 @@ No official demo held this sprint, however we showed the customer an example pag
 **Short summary**
 * A lot of sickness
 * A lot of report work and remnants of sprint 0
-* Data confusion
+* Data confusion with the data from SVV. Some fields didn't make any sense. Clarified later with Johan.
 * Tutorials
 * Map switching (Google maps isn't free when userbase increases, SVV are making their own map. Leaflet is a good library for map funcitons). Trying SVV Map + Leaflet instead of Google Maps API
 
