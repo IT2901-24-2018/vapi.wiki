@@ -6,4 +6,13 @@
 
 ### Sprint Retrospective: 
 
+### Improvement matrix
+|Action | Responsible   | Comment          |
+|-------| :-------------: | ------------- |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+
 ### Additional notes: 
