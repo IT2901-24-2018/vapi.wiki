@@ -1,6 +1,3 @@
-### Sprint Duration: 
-16. april - 29. april
-
 ### Sprint Goal:
 
 ### Sprint Planning: 
