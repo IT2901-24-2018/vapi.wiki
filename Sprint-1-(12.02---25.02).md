@@ -1,6 +1,3 @@
-### Sprint Duration: 
-12. feb - 25. feb
-
 ### Sprint Goal:
 The goal is to have a website with a map
 * We did not reach this goal as we did not finish any user stories
