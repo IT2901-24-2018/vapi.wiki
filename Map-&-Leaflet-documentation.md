@@ -8,7 +8,7 @@
 * Can use most tile layers for map, our tile layer linked below:
 
 Tiles from SVV:
-`http://.nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer/tile/{z}/{y}/{x}`
+`http://nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer/tile/{z}/{y}/{x}`
 
 We use a projection from **proj4leaflet** to match our GPS-coordinates
 
