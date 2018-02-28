@@ -53,5 +53,13 @@ No official demo held this sprint, however we showed the customer an example pag
 
 ![](https://scontent-arn2-1.xx.fbcdn.net/v/t35.0-12/s2048x2048/28555386_1600500840068827_1527347128_o.jpg?oh=0059713ff50d82ef01948f64230b47b5&oe=5A95F2B8)
 
+### Improvement matrix
+|Action | Responsible   | Comment          |
+|-------| :-------------: | ------------- |
+|Look at the project board more often      | Team             | This makes everyone more updated and prevents redundant work. |
+|       | 2             | As a user, I want to see the last time a road segment was maintained.      |
+|2      | 8             | As a user, I would like to see weather conditions that might influence (or have influenced) the road conditions.
+|
+
 ### Additional notes: 
 No user stories finished, pushed down to Sprint 2. Re-estimating [releaseplan](https://docs.google.com/spreadsheets/d/1ld8oIHslK9KT29kc6RieFAEF1uWYKToZBpk95Nle2zY/edit#gid=0) based on the delayed tasks.
