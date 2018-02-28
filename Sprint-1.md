@@ -17,7 +17,7 @@ No official demo held this sprint, however we showed the customer an example pag
 * A lot of report work and remnants of sprint 0
 * Data confusion with the data from SVV. Some fields didn't make any sense. Clarified later with Johan.
 * Tutorials
-* Map switching (Google maps isn't free when userbase increases, SVV are making their own map. Leaflet is a good library for map funcitons). Trying SVV Map + Leaflet instead of Google Maps API
+* Map switching (Google maps isn't free when user base increases, SVV are making their own map. Leaflet is a good library for map functions). Trying SVV Map + Leaflet instead of Google Maps API
 
 **General feedback**
 * We want to improve the overhead by shortening recap meetings. Set time restraint - 1 min per person
