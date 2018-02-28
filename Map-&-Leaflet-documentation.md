@@ -7,11 +7,10 @@
 * Includes a lot of [plugins](http://leafletjs.com/plugins.html). These extends the core functionality of Leaflet.
 * Can use most tile layers for map, our tile layer linked below:
 
-`http://m{s}.nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer/tile/{z}/{y}/{x}`
+Tiles from SVV:
+`http://.nvdbcache.geodataonline.no/arcgis/rest/services/Trafikkportalen/GeocacheTrafikkJPG/MapServer/tile/{z}/{y}/{x}`
 
-This layer should provide a map that looks like [this](https://www.vegvesen.no/vegkart/vegkart/)
-
-Use a projection from **proj4leaflet** to match our GPS-coordinates, here's a [guide](https://kartena.github.io/Proj4Leaflet/) on how to use proj4leaflet.
+We use a projection from **proj4leaflet** to match our GPS-coordinates
 
 >Use [React-leaflet](https://react-leaflet.js.org/) for react documentation and implementation. Might be worth looking into this [guide](https://www.azavea.com/blog/2016/12/05/getting-started-with-react-and-leaflet/) as well.<
 
