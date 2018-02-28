@@ -15,9 +15,17 @@ No official demo held this sprint, however we showed the customer an example pag
 **Short summary**
 * A lot of sickness
 * A lot of report work and remnants of sprint 0
-* Data confusion with the data from SVV. Some fields didn't make any sense. Clarified later with Johan.
+* Data confusion with the data from SVV. Clarified later with Johan.
+    * In "the_geom" field, each data point had a duplicate linestring. In total there were two linestrings, with each data point having one of the two. We were told by Johan to exclude these linestrings from the application. 
+    * "vegref" had IDs not corresponding with actual road IDs. An employee later informed us that these IDs change over time. 
+    * Some fields were in UTM and had to be converted to latlong. 
 * Tutorials
-* Map switching (Google maps isn't free when user base increases, SVV are making their own map. Leaflet is a good library for map functions). Trying SVV Map + Leaflet instead of Google Maps API
+    * Django Girls 
+    * Django Rest Framework
+* Map switching 
+    * Customer had not read release plan and was not aware we were using Google Maps
+    * Google maps is not free when user base increases, SVV are making their own map. Leaflet is a good library for map functions. 
+    * Trying SVV Map + Leaflet instead of Google Maps API.
 
 **General feedback**
 * We want to improve the overhead by shortening recap meetings. Set time restraint - 1 min per person
