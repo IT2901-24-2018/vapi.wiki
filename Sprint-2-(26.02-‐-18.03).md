@@ -1,6 +1,3 @@
-### Sprint Duration: 
-26. feb - 18. march
-
 ### Sprint Goal:
 Have a website with a map and weather data, deliver about fullworthy report for feedback
 
