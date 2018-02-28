@@ -105,10 +105,9 @@ The overall structure of the XML is as follows
         * precipitation during this time period (2h)
     * (fourth time) start = n-3 and end = n
         * precipitation during this time period (3h)
+
 Repeat with n+1 
  
-
-
 ### How to use the Weathericon API
 The Weathericon is an API for displaying weathericons, for example the [sun](https://api.met.no/weatherapi/weathericon/1.1/?symbol=1&content_type=image/png). It is only a compliment to the base MET API and doesn't include any new data besides the opportunity to visualize the weather in a neat way. 
 
