@@ -38,13 +38,6 @@ No official demo held this sprint, however we showed the customer an example pag
 * Be more active on the wiki, regarding both writing and reading about the project. Includes writing things in the wiki when learning something new, or doing something technical
 * Communicate better the status of the project (to the customer)
 
-**General suggestions for improvements**
-1. Look at project board more often
-2. When we take on tasks, actually plan out how the assignees will handle it
-3. Keep track of neighbour and whip each other into shape
-4. More strict customer relation, make it clearer what we expect from them
-5. Be more active on the wiki, writing new knowledge and the likes. 
-
 **What we are happy about**
 * Good moral in group, no absence due to shitty excuses
 * Great communication in group
