@@ -57,9 +57,10 @@ No official demo held this sprint, however we showed the customer an example pag
 |Action | Responsible   | Comment          |
 |-------| :-------------: | ------------- |
 |Look at the project board more often      | Team             | This makes everyone more updated and prevents redundant work. |
-|       | 2             | As a user, I want to see the last time a road segment was maintained.      |
-|2      | 8             | As a user, I would like to see weather conditions that might influence (or have influenced) the road conditions.
-|
+| Plan how to implement tasks     |      Team        | Do not run around like a headless chicken, planning makes perfect             |
+| Get team members back into focus if they spend to much time surfing the interwebs     |      Team        |  Break are fine, but we should strive to use the working hours at the project            |
+| More strict customer relation, make it clear what we expect from them     |      Team, Customer       | Unstructured meetings does not seem to be very rewarding             |
+| Write new knowledge at wiki / update wiki     |      Team        | This is to provide gathered information to the rest of the team             |
 
 ### Additional notes: 
 No user stories finished, pushed down to Sprint 2. Re-estimating [releaseplan](https://docs.google.com/spreadsheets/d/1ld8oIHslK9KT29kc6RieFAEF1uWYKToZBpk95Nle2zY/edit#gid=0) based on the delayed tasks.
