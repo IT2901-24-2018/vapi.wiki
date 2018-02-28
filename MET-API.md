@@ -69,12 +69,12 @@ There is also an instance of a fifth (time) that displays the precipitation from
     * product class="pointData"
         * time datatype="forecast" from="yyyy-mm-ddThh:mm:ssZ" to="yyyy-mm-ddThh:mm:ssZ" 
             * location altitude= "meter over havet" latitude="x" longitude="y"
-                * temperature id="TTT" unit="celsius" value="" Temperatur er noe av dataen som er relevant for oss
-                * Irrelevant windDirection id="dd" deg="" name="" Urellevant
-                * Irrelevant windSpeed id="ff" mps="" beaufort="" name="" Urellevant
-                * Irrelevant windGust id="ff_gust" mps="" Urellevant
-                * Irrelevant areaMaxWindSpeed mps="" Urellevant
-                * Irrelevant humidity value="" unit="percent" Urellevant
+                * temperature id="TTT" unit="celsius" value="" Temperature is something that is relevant for the project
+                * Irrelevant windDirection id="dd" deg="" name="" 
+                * Irrelevant windSpeed id="ff" mps="" beaufort="" name="" 
+                * Irrelevant windGust id="ff_gust" mps="" 
+                * Irrelevant areaMaxWindSpeed mps="" 
+                * Irrelevant humidity value="" unit="percent" 
                 * Irrelevant pressure id="pr" unit="hPa" value="1046.7"
                 * Irrelevant cloudiness id="NN" percent="0.0"
                 * Irrelevant fog id="FOG" percent="0.0"
