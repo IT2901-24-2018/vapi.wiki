@@ -8,5 +8,14 @@ SPM meeting held 26th of February. Re-estimated [releaseplan](https://docs.googl
 
 ### Sprint Retrospective: 
 
+### Improvement matrix
+|Action | Responsible   | Comment          |
+|-------| :-------------: | ------------- |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+| -     |      -        | - |
+
 ### Additional notes: 
 It is important to deliver the mid-term report before 18. march due to feedback from supervisor.
