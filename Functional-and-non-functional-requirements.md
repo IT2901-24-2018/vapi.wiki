@@ -5,7 +5,7 @@ Our solution should fulfill both the functional and non-functional requirements 
 |-------| :-------------: | ------------- |
 |1      | 3             | As a user, I want to see a color-based map that allows me easily see the condition of a given road segment. |
 |       | 2             | As a user, I want to see the last time a road segment was maintained.      |
-|2      | 8 | are neat      | As a user, I would like to see weather conditions that might influence (or have influenced) the road conditions.
+|2      | 8             | As a user, I would like to see weather conditions that might influence (or have influenced) the road conditions.
 ||5|As a user, I want to plot a route to my destination and see information about the road conditions on that route.|
 ||6|As a user, I would like to provide feedback on a given road segment, in order to document shortcomings on my travel path.|
 ||9|As a user, I would like to show and hide feedback from other users.|
