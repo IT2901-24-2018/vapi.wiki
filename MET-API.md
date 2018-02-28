@@ -95,8 +95,17 @@ There is also an instance of a fifth (time) that displays the precipitation from
                 * precipitation unit="mm" value="0.0" minvalue="0.0" maxvalue="0.0"
                 * symbol id="Sun" number="1"
 
-
- 
+The overall structure of the XML is as follows 
+* product 
+    * (first time) where hour = n  
+        * current data at n
+    * (second time) start = n-1 and end = n
+        * precipitation during this time period (1h)
+    * (third time) start = n-2 and end = n
+        * precipitation during this time period (2h)
+    * (fourth time) start = n-3 and end = n
+        * precipitation during this time period (3h)
+Repeat with n+1 
  
 
 
