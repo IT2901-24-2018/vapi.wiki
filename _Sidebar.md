@@ -11,7 +11,7 @@
 * Development process and guidelines
     * Sprints
         * [Sprint 0](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
-        * [Sprint 1]https://github.com/IT2901-24-2018/orm/wiki/Sprint-1-(12.02--to-25.02)
+        * [Sprint 1](https://github.com/IT2901-24-2018/orm/wiki/Sprint-1-(12.02--to-25.02)
         * [Sprint 2](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
         * [Sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
         * [Sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
