@@ -10,12 +10,12 @@
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
 * Development process and guidelines
     * Sprints
-        * [Sprint 0](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
-        * [Sprint 1](https://github.com/IT2901-24-2018/orm/wiki/Sprint-1-(12.02-%E2%80%90-25.02))
-        * [Sprint 2](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
-        * [Sprint 3](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
-        * [Sprint 4](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
-        * [Sprint 5](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
+        * [Sprint 0 (pre12.02)](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-0)
+        * [Sprint 1 (12.02 ‐ 25.02)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-1-(12.02-%E2%80%90-25.02))
+        * [Sprint 2 (26.02 ‐ 18.03)](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-2)
+        * [Sprint 3 (04.04 ‐ 15.04)](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-3)
+        * [Sprint 4 (16.04 ‐ 29.04)](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-4)
+        * [Sprint 5 (30.04 ‐ 13.05)](https://github.com/IT2901-24-2018/bit24/wiki/Sprint-5)
     * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
     * [How to document bugs](https://github.com/IT2901-24-2018/bit24/wiki/How-to-document-bugs)
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
