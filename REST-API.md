@@ -5,15 +5,16 @@ Will return the API Root with links to the other endpoints of the api.
 # How to use
 As of right now everything is in development
 
-## Planned features
+# Planned features
 
-### Endpoints
+## Endpoints
 
-#### In progress
+### In progress
 
-##### POST road network
+#### POST road network
 `/api/roadnetwork/`
-##### POST production data (maintenance data?)
+
+#### POST production data (maintenance data?)
 `/api/productiondata/` (`/api/maintenancedata/`)
 
 Should accept a list of production data entries on the format:
@@ -42,7 +43,7 @@ Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv
 
 Can allow GET, HEAD and OPTIONS requests.
 
-#### Later
+### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
 - Retrieve a road segment.
 
