@@ -62,7 +62,7 @@ You can set your own permissions by doing this:
 
 `permission_classes = (permissions.IsAuthenticatedOrReadOnly,)`
 
-permission_classes takes a tuple. IsAuthenticatedOrReadOnly is a built in permission class and there are a few [others](http://www.django-rest-framework.org/api-guide/permissions/#api-reference), but you can make your own permission classes. (See below)
+permission_classes takes a tuple. IsAuthenticatedOrReadOnly is a built in permission class and there are a few [others](http://www.django-rest-framework.org/api-guide/permissions/#api-reference), but you can make your [own permission classes](#custom-permissions). (See below)
 
 ## Custom permissions
 Make a `api/permissions.py` file.
@@ -92,15 +92,23 @@ A serializer allow complex data such as model instances to be converted to nativ
 data types that can be rendered into html or json. It also provide deserialization, allowing
 data to be converted back to complex data.
 
+### HyperlinkedModelSerializer
+A HyperlinkedModelSerializer is a ModelSerializer that generates a url for each row in a database table. Say you are making a serializer for the built in User model. If you use a HyperlinkedModelSerializer add a 'url' field to the fields metaoption and do a GET request to the api user endpoint. It will list all the users and also give a url to each specific user that can used for another GET request.
+
 ### The Meta class
 The Meta class has many different options that can be set.
+
 #### Model
-The model option specifies which model this serializer uses (database model).
+The model option specifies which model this serializer uses (database model). `model = User`
+
 #### Fields
-The fields option selects which fields from the model the serializer uses when serializing/deserializing.
+The fields option selects which fields from the model the serializer uses when serializing/deserializing. `fields = ('id', 'username')`
+
 ## Models
+
 ### Meta class
 Similar to serializers the models supports metadata.
+
 #### Abstract
 The abstract option sets the model to be abstract. This can be used to make a template model with base fields if you want several of your models to have some of the same fields.
 
