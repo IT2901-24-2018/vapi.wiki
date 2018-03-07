@@ -10,16 +10,21 @@ As of right now everything is in development
 ## Planned features
 
 ### Endpoints
+Are easy to change the name of.
 #### Sprint 1
-TODO: Specify the endpoints
-- post road network:
-- post production data:
+- POST road network: `/api/roadnetwork/`
+- POST production data (maintenance data?): `/api/productiondata/` (`/api/maintenancedata/`)
+
+Need to decide if the above endpoint should accept GET requests as well.
+
+Need to look into how to accept bulks of data.
 
 #### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
-- Retrieve a stretch of road.
+- Retrieve a road segment.
 
 # How to
+
 ## Put api root at /api/
 In `backend/urls.py` include your api app's urls.py file.
 ```
@@ -40,13 +45,16 @@ urlpatterns = [
 
 # Short explanations (and possibly some tip and tricks)
 See the [Django](https://docs.djangoproject.com/en/2.0/) and [Django Rest Framework](http://www.django-rest-framework.org/#api-guide) documentation for more informantion
+
 ## Urls
 `api/urls.py` is the file where the api is routed. In the file there is a section where the router is declared and the different viewsets are registered and a urlpatterns variable that just places the api router on `/api/`. In the routing section, to add a new endpoint, just add new line with `router.register(r'<endpoint>', <viewset>)`
 
 If <endpoint> is replaced with users, `/api/users` will be the endpoint for the viewset.
+
 ## Views (viewsets)
 Using a `ModelViewSet` list, create, retrieve, update and destroy actions are provided and do need to be declared, but can be overridden.
 There are others like `ReadOnlyModelViewSet` (pretty self explanatory what it does).
+
 ### Queryset
 The queryset variable is what set of data from the database to use with the serializer. In case of a basic viewset for a database model set it to `queryset = <modelname>.objects.all()`.
 
@@ -65,7 +73,7 @@ You can set your own permissions by doing this:
 permission_classes takes a tuple. IsAuthenticatedOrReadOnly is a built in permission class and there are a few [others](http://www.django-rest-framework.org/api-guide/permissions/#api-reference), but you can make your [own permission classes](#custom-permissions). (See below)
 
 ## Custom permissions
-Make a `api/permissions.py` file.
+Make an `api/permissions.py` file.
 
 Example:
 ```
@@ -84,6 +92,8 @@ class IsAdminOrReadOnly(permissions.BasePermission):
             return request.user.is_staff
 ```
 Description of class in docstring.
+
+Checks if user is flagged as `is_staff`.
 
 The permissions.SAFE_METHODS is a tuple containing the request methods GET, OPTIONS and HEAD.
 
