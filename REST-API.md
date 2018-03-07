@@ -40,7 +40,53 @@ urlpatterns = [
 
 # Short explanations (and possibly some tip and tricks)
 See the [Django](https://docs.djangoproject.com/en/2.0/) and [Django Rest Framework](http://www.django-rest-framework.org/#api-guide) documentation for more informantion
-## Views
+## Urls
+`api/urls.py` is the file where the api is routed. In the file there is a section where the router is declared and the different viewsets are registered and a urlpatterns variable that just places the api router on `/api/`. In the routing section, to add a new endpoint, just add new line with `router.register(r'<endpoint>', <viewset>)`
+
+If <endpoint> is replaced with users, `/api/users` will be the endpoint for the viewset.
+## Views (viewsets)
+Using a `ModelViewSet` list, create, retrieve, update and destroy actions are provided and do need to be declared, but can be overridden.
+There are others like `ReadOnlyModelViewSet` (pretty self explanatory what it does).
+### Queryset
+The queryset variable is what set of data from the database to use with the serializer. In case of a basic viewset for a database model set it to `queryset = <modelname>.objects.all()`.
+
+We may have to use other, more complex queries for some of the functionality.
+
+### Serializer class
+Selects which serializer to use for serializing and deserializing the data from/to the database. See the Serializer section for more information.
+
+### Permission classes
+Some viewsets, like `ReadOnlyModelViewSet` have inbuilt permissions.
+
+You can set your own permissions by doing this:
+
+`permission_classes = (permissions.IsAuthenticatedOrReadOnly,)`
+
+permission_classes takes a tuple. IsAuthenticatedOrReadOnly is a built in permission class and there are a few [others](http://www.django-rest-framework.org/api-guide/permissions/#api-reference), but you can make your own permission classes. (See below)
+
+## Custom permissions
+Make a `api/permissions.py` file.
+
+Example:
+```
+from rest_framework import permissions
+
+
+class IsAdminOrReadOnly(permissions.BasePermission):
+    """
+    Custom permission to only allow admins to create and edit.
+    Read only for normal users and unauthorized users.
+    """
+    def has_permission(self, request, view):
+        if request.method in permissions.SAFE_METHODS:
+            return True
+        else:
+            return request.user.is_staff
+```
+Description of class in docstring.
+
+The permissions.SAFE_METHODS is a tuple containing the request methods GET, OPTIONS and HEAD.
+
 ## Serializers
 A serializer allow complex data such as model instances to be converted to native Python
 data types that can be rendered into html or json. It also provide deserialization, allowing
