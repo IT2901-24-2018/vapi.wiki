@@ -39,7 +39,37 @@ urlpatterns = [
     url(r'api/', include(router.urls))
 ]
 ```
-## 
+## Make an endpoint accept a list in POST request
+Override the create method to set the many flag in the serializer to True
+
+Example:
+```
+from rest_framework import viewsets, status
+from rest_framework.response import Response
+from api.models import RoadSegment
+from api.serializers import RoadSegmentSerializer
+
+
+class RoadSegmentViewSet(viewsets.ModelViewSet):
+    queryset = RoadSegment.objects.all()
+    serializer_class = RoadSegmentSerializer
+
+    def create(self, request, *args, **kwargs):
+        serializer = self.get_serializer(data=request.data, many=True)
+
+        if serializer.is_valid():
+            serializer.save()
+            headers = self.get_success_headers(serializer.data)
+            return Response(serializer.data, status=status.HTTP_201_CREATED,
+                            headers=headers)
+
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+```
+Example of POST request:
+
+`r = requests.post(url, json=roads)`
+
+Use the json field to pass the data.
 
 # Short explanations (and possibly some tips and tricks)
 See the [Django](https://docs.djangoproject.com/en/2.0/) and [Django Rest Framework](http://www.django-rest-framework.org/#api-guide) documentation for more informantion
