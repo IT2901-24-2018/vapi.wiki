@@ -27,10 +27,20 @@ Should accept a list of production data entries on the format:
         "endlong": null,
         ...
     },{
+        "time": "YYYY-MM-DDThh:mm:ss",
+        "startlat": null,
+        "startlong": null,
+        "endlat": null,
+        "endlong": null,
+        ...
     }
 ]
 ```
-Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode"
+Can also accept single POST requests.
+
+Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode".
+
+Can allow GET, HEAD and OPTIONS requests.
 
 #### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
