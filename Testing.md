@@ -14,6 +14,20 @@ Jest will look for test files with any of the following popular naming conventio
 
 As mentioned in the "How to use" we will position our tests in the __tests__ folders located next to the relevant component. 
 
+### Tests for the API
+
+Here are some general tips for testing an API
+* Functionality testing — the API works and does exactly what it’s supposed to do.
+* Reliability testing — the API can be consistently connected to and lead to consistent results
+* Load testing — the API can handle a large amount of calls
+* Creativity testing — the API can handle being used in different ways.
+* Security testing — the API has defined security requirements including authentication, permissions and access controls. * See some API security tips for protecting vital data
+* Proficiency testing — the API increases what developers are able to do.
+* API documentation testing — also called discovery testing, the API documentation easily guides the user.
+* Negative Testing — checking for every kind of wrong input the user can possibly supply 
+
+[Here](https://www.soapui.org/testing-dojo/world-of-api-testing/api-testing-101.html) is a further explanation on the points mentioned above.
+
 ### How do I run the tests? 
 
 Typing npm test will open up an interface for you in the command line. Here Jest will launch in Watch mode, first scanning for every test located in the repository. 
