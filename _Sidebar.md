@@ -2,7 +2,6 @@
 * [Home](https://github.com/IT2901-24-2018/bit24/wiki)
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
-    * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
 * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
 * [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
@@ -27,3 +26,4 @@
     * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
     * [What to do when asbsent](https://github.com/IT2901-24-2018/orm/wiki/What-to-do-when-absent)
     * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
+    * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
