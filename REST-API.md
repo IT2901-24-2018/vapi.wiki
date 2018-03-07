@@ -9,13 +9,28 @@ As of right now everything is in development
 
 ### Endpoints
 
-#### Sprint 1
-- POST road network: `/api/roadnetwork/`
-- POST production data (maintenance data?): `/api/productiondata/` (`/api/maintenancedata/`)
+#### In progress
 
-Need to decide if the above endpoint should accept GET requests as well.
+##### POST road network
+`/api/roadnetwork/`
+##### POST production data (maintenance data?)
+`/api/productiondata/` (`/api/maintenancedata/`)
 
-Need to look into how to accept data in bulk.
+Should accept a list of production data entries on the format:
+```
+[
+    {
+        "time": "YYYY-MM-DDThh:mm:ss",
+        "startlat": null,
+        "startlong": null,
+        "endlat": null,
+        "endlong": null,
+        ...
+    },{
+    }
+]
+```
+Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode"
 
 #### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
@@ -39,7 +54,7 @@ urlpatterns = [
     url(r'api/', include(router.urls))
 ]
 ```
-## Make an endpoint accept a list in POST request
+## Make an endpoint accept both list and single dict in POST request
 Override the create method to set the many flag in the serializer to True
 
 Example:
@@ -55,21 +70,35 @@ class RoadSegmentViewSet(viewsets.ModelViewSet):
     serializer_class = RoadSegmentSerializer
 
     def create(self, request, *args, **kwargs):
-        serializer = self.get_serializer(data=request.data, many=True)
+        many = False
 
+        # Check if the incoming data is a list
+        # If it is a list set the many flag to True
+        if isinstance(request.data, list):
+            many = True
+
+        # Instantiates the serializer
+        serializer = self.get_serializer(data=request.data, many=many)
+
+        # Checks if the serializer is valid and takes the necessary actions
         if serializer.is_valid():
             serializer.save()
             headers = self.get_success_headers(serializer.data)
             return Response(serializer.data, status=status.HTTP_201_CREATED,
                             headers=headers)
 
+        # If not valid return error
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 ```
 Example of POST request:
 
-`r = requests.post(url, json=roads)`
+```
+import requests
+r = requests.post(url, json=roads)
+print(r.text)
+```
 
-Use the json field to pass the data.
+Use the json field to pass the data (for lists).
 
 # Short explanations (and possibly some tips and tricks)
 See the [Django](https://docs.djangoproject.com/en/2.0/) and [Django Rest Framework](http://www.django-rest-framework.org/#api-guide) documentation for more informantion
