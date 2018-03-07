@@ -15,7 +15,7 @@ As of right now everything is in development
 
 Need to decide if the above endpoint should accept GET requests as well.
 
-Need to look into how to accept bulks of data.
+Need to look into how to accept data in bulk.
 
 #### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
