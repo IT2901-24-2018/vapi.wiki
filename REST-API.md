@@ -5,12 +5,10 @@ Will return the API Root with links to the other endpoints of the api.
 # How to use
 As of right now everything is in development
 
-
-
 ## Planned features
 
 ### Endpoints
-Are easy to change the name of.
+
 #### Sprint 1
 - POST road network: `/api/roadnetwork/`
 - POST production data (maintenance data?): `/api/productiondata/` (`/api/maintenancedata/`)
@@ -43,13 +41,15 @@ urlpatterns = [
 ```
 ## 
 
-# Short explanations (and possibly some tip and tricks)
+# Short explanations (and possibly some tips and tricks)
 See the [Django](https://docs.djangoproject.com/en/2.0/) and [Django Rest Framework](http://www.django-rest-framework.org/#api-guide) documentation for more informantion
 
 ## Urls
 `api/urls.py` is the file where the api is routed. In the file there is a section where the router is declared and the different viewsets are registered and a urlpatterns variable that just places the api router on `/api/`. In the routing section, to add a new endpoint, just add new line with `router.register(r'<endpoint>', <viewset>)`
 
 If <endpoint> is replaced with users, `/api/users` will be the endpoint for the viewset.
+
+It is fairly easy to change the name of an endpoint.
 
 ## Views (viewsets)
 Using a `ModelViewSet` list, create, retrieve, update and destroy actions are provided and do need to be declared, but can be overridden.
