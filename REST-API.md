@@ -13,10 +13,10 @@ Accepts lists on this form:
 [
     {
         "time": "YYYY-MM-DDThh:mm:ss",
-        "startlat": ddd.dddddd,
-        "startlong": ddd.dddddd,
-        "endlat": ddd.dddddd,
-        "endlong": ddd.dddddd,
+        "startlat": ddd.ddddddddddddd,
+        "startlong": ddd.ddddddddddddd,
+        "endlat": ddd.ddddddddddddd,
+        "endlong": ddd.ddddddddddddd,
         "torrsprederaktiv": <True/False∕null>,
         "plogaktiv": <True/False∕null>,
         "vatsprederaktiv": <True/False∕null>,
