@@ -45,32 +45,12 @@ In the response there will be a list of the received data.
 #### POST road network
 `/api/roadnetwork/`
 
-#### POST production data (maintenance data?)
-`/api/productiondata/` (`/api/maintenancedata/`)
+#### POST production data
+`/api/productiondata/`
 
-Should accept a list of production data entries on the format:
-```
-[
-    {
-        "time": "YYYY-MM-DDThh:mm:ss",
-        "startlat": null,
-        "startlong": null,
-        "endlat": null,
-        "endlong": null,
-        ...
-    },{
-        "time": "YYYY-MM-DDThh:mm:ss",
-        "startlat": null,
-        "startlong": null,
-        "endlat": null,
-        "endlong": null,
-        ...
-    }
-]
-```
 Can also accept single POST requests.
 
-Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode".
+Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode". Rename to English.
 
 Can allow GET, HEAD and OPTIONS requests.
 
