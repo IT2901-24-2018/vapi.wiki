@@ -5,6 +5,37 @@ Will return the API Root with links to the other endpoints of the api.
 # How to use
 As of right now everything is in development
 
+## Production data endpoint
+Located at `/api/productiondata/` (Could be changed to `/api/prod-data/`)
+
+Accepts lists on this form:
+```
+[
+    {
+        "time": "YYYY-MM-DDThh:mm:ss",
+        "startlat": ddd.dddddd,
+        "startlong": ddd.dddddd,
+        "endlat": ddd.dddddd,
+        "endlong": ddd.dddddd,
+        "torrsprederaktiv": <True/False∕null>,
+        "plogaktiv": <True/False∕null>,
+        "vatsprederaktiv": <True/False∕null>,
+        "materialtype_kode": <True/False∕null>
+    },{
+        "time": "YYYY-MM-DDThh:mm:ss",
+        "startlat": ddd.dddddd,
+        "startlong": ddd.dddddd,
+        "endlat": ddd.dddddd,
+        "endlong": ddd.dddddd,
+        "torrsprederaktiv": <True/False∕null>,
+        "plogaktiv": <True/False∕null>,
+        "vatsprederaktiv": <True/False∕null>,
+        "materialtype_kode": <True/False∕null>
+    }
+]
+```
+In the response there will be a list of the received data.
+
 # Planned features
 
 ## Endpoints
