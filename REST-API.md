@@ -17,23 +17,24 @@ Accepts lists on this form:
         "startlong": ddd.ddddddddddddd,
         "endlat": ddd.ddddddddddddd,
         "endlong": ddd.ddddddddddddd,
-        "torrsprederaktiv": <True/False∕null>,
-        "plogaktiv": <True/False∕null>,
-        "vatsprederaktiv": <True/False∕null>,
-        "materialtype_kode": <True/False∕null>
+        "torrsprederaktiv": <True/False>,
+        "plogaktiv": <True/False>,
+        "vatsprederaktiv": <True/False>,
+        "materialtype_kode": <True/False>
     },{
         "time": "YYYY-MM-DDThh:mm:ss",
         "startlat": ddd.dddddd,
         "startlong": ddd.dddddd,
         "endlat": ddd.dddddd,
         "endlong": ddd.dddddd,
-        "torrsprederaktiv": <True/False∕null>,
-        "plogaktiv": <True/False∕null>,
-        "vatsprederaktiv": <True/False∕null>,
-        "materialtype_kode": <True/False∕null>
+        "torrsprederaktiv": <True/False>,
+        "plogaktiv": <True/False>,
+        "vatsprederaktiv": <True/False>,
+        "materialtype_kode": <True/False>
     }
 ]
 ```
+Exclude "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" or "materialtype_kode" fields to set to null.
 In the response there will be a list of the received data.
 
 # Planned features
