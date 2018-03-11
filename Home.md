@@ -1,5 +1,7 @@
 # Welcome to the BIT24 wiki!
 
+## Project description V1
+
 ### This is the project proposal for our group, 24, in norwegian:
 
 > "Utvikling av publikumsløsning for tilstand på gang/sykkel-veg.
@@ -34,5 +36,7 @@ After a discussion with the customer, we have reduced the task to:
 * Admin functionalities
 * GPS features 
 
+## Project description V2
 
+## Project description V3
 
