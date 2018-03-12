@@ -17,24 +17,29 @@ Accepts lists on this form:
         "startlong": ddd.ddddddddddddd,
         "endlat": ddd.ddddddddddddd,
         "endlong": ddd.ddddddddddddd,
-        "torrsprederaktiv": <True/False>,
-        "plogaktiv": <True/False>,
-        "vatsprederaktiv": <True/False>,
-        "materialtype_kode": <String>
-    },{
-        "time": "YYYY-MM-DDThh:mm:ss",
-        "startlat": ddd.dddddd,
-        "startlong": ddd.dddddd,
-        "endlat": ddd.dddddd,
-        "endlong": ddd.dddddd,
-        "torrsprederaktiv": <True/False>,
-        "plogaktiv": <True/False>,
-        "vatsprederaktiv": <True/False>,
-        "materialtype_kode": <String>
-    }
+
+        # The fields below are optional
+        "dry_spreader_active": <True/False>,
+        "plow_active": <True/False>,
+        "wet_spreader_active": <True/False>,
+        "brush_active": <True/False>
+        "material_type_code": <Integer>
+    },
+    ...
 ]
 ```
-Exclude "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" or "materialtype_kode" fields to set to null.
+Exclude "dry_spreader_active", "plow_active", "wet_spreader_active", "brush_active" or "material_type_code" fields to set them to null.
+
+For "material_type_code" the values correspond to these materials:
+- 1: Tørrsand
+- 2: Saltblandet sand
+- 3: Fastsan    
+- 4: Tørt salt (NaCl    
+- 5: Befuktet Salt (NaCl)
+- 6: Saltslurry (NaCl)
+- 7: Saltløsning (NaCl)
+- 11: Befuktet salt og saltslurry
+
 The response will echo the inserted data.
 
 ### Usage
