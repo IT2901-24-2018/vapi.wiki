@@ -80,8 +80,7 @@ class ProductionDataTest(TestCase):
     def setUp(self):
         ProductionData.objects.create(
             time=timezone.now(), startlat=60.7758584, startlong=20.756444,
-            endlat=60.45454, endlong=20.57575,
-            plow_active=True
+            endlat=60.45454, endlong=20.57575, plow_active=True
         )
 
     def test_prod_data(self):
