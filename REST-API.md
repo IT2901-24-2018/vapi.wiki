@@ -35,7 +35,16 @@ Accepts lists on this form:
 ]
 ```
 Exclude "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" or "materialtype_kode" fields to set to null.
-In the response there will be a list of the received data.
+The response will echo the inserted data.
+
+### Usage
+Python script:
+```
+import requests
+
+r = requests.post(url, json=roads, auth=('username', 'password'))
+print(r.status_code, r.text)
+```
 
 # Planned features
 
