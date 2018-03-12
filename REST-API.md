@@ -47,7 +47,7 @@ Python script:
 ```
 import requests
 
-r = requests.post(url, json=roads, auth=('username', 'password'))
+r = requests.post('url', json=list_of_data, auth=('username', 'password'))
 print(r.status_code, r.text)
 ```
 
@@ -60,20 +60,38 @@ print(r.status_code, r.text)
 #### POST road network
 `/api/roadnetwork/`
 
-#### POST production data
-`/api/productiondata/`
-
-Can also accept single POST requests.
-
-Need to decide what to do with "torrsprederaktiv", "plogaktiv", "vatsprederaktiv" and "materialtype_kode". Rename to English.
-
-Can allow GET, HEAD and OPTIONS requests.
-
 ### Later
 - Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
 - Retrieve a road segment.
 
 # How to
+
+## Make test for db model
+```
+from django.test import TestCase
+from api.models import ProductionData
+
+
+class ProductionDataTest(TestCase):
+    """
+    Test module for ProductionData.
+    """
+
+    def setUp(self):
+        ProductionData.objects.create(
+            time=timezone.now(), startlat=60.7758584, startlong=20.756444, endlat=60.45454, endlong=20.57575,
+            plow_active=True
+        )
+
+    def test_prod_data(self):
+        """
+        Test input of one ProductionData object
+        """
+        prod_data = ProductionData.objects.all()
+        # Check that there is one and only one item in prod-data table
+        self.assertEqual(len(prod_data), 1)
+
+```
 
 ## Put api root at /api/
 In `backend/urls.py` include your api app's urls.py file.
