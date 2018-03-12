@@ -20,7 +20,7 @@ Accepts lists on this form:
         "torrsprederaktiv": <True/False>,
         "plogaktiv": <True/False>,
         "vatsprederaktiv": <True/False>,
-        "materialtype_kode": <True/False>
+        "materialtype_kode": <String>
     },{
         "time": "YYYY-MM-DDThh:mm:ss",
         "startlat": ddd.dddddd,
@@ -30,7 +30,7 @@ Accepts lists on this form:
         "torrsprederaktiv": <True/False>,
         "plogaktiv": <True/False>,
         "vatsprederaktiv": <True/False>,
-        "materialtype_kode": <True/False>
+        "materialtype_kode": <String>
     }
 ]
 ```
