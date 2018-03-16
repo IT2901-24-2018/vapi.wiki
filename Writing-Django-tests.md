@@ -45,3 +45,4 @@ Serialize the query: `serializer = ModelNameSerializer(data, many=True)`.
 
 Set the `many=True` flag if the query returns more than one object.
 
+Get the data from the serializer with `serializer.data`
