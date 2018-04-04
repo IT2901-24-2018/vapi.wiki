@@ -6,6 +6,7 @@
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Road Segmenting](https://github.com/IT2901-24-2018/orm/wiki/Road-Segmenting)
     * [Road Network Fetching](https://github.com/IT2901-24-2018/orm/wiki/Road-Network-Fetching)
+* [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
 * [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
