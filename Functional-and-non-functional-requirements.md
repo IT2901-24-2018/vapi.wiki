@@ -8,20 +8,14 @@ Our solution should fulfill both the functional and non-functional requirements 
 |1      | -             | - |
 |2      | 25             | As a DG I want the system to gather, update and segment the road network and store it in the database.|
 ||28|As a DP I want the API to support production data as input.|
-
-|3|11|As an admin, I would like a dashboard to digest and handle feedback information.|
-||4|As a user, I want to see what kind of maintenance has been completed on a given road segment.|
-||14|As a user, I would like to be able to see where I am on the map.|
-||1|As a user, I would like to be able to register and log in to the system.|
-|4|15|As a user, I would like to be able to favorite roads and routes, so that I can easily access my frequent roads and routes.|
-||12|As an admin, I would like to be able to moderate crude feedback.|
-||21|As a user, I want to be able to report crude and inappropriate user feedback.|
-||17|As a user, I would like to give feedback an importance rating |
-||7|As a user, I would like to comment on feedback from other users.|
-|5|13|As a user, I would like to view user feedback as a heatmap, to intuitively see where users report that road conditions are consistently poor.|
-||16|As a user, I would like to get information about my favorite roads as notifications and/or daily digests.|
-||18|As a user, I would like to adjust the feed of notifications I receive.|
-||10|As a user I would like to filter roads based on my means of transportation.|
+|3|23|As a user of the system I want the production data to be correctly mapped to a road segment.|
+||24|As a user I want the system to check if new production data belongs to a road with already existing production data  |
+||27|As a DG I want to be able to retreive the attributes of a given road segment.|
+|4|8|As a DG, I would like to see weather data on a given road segment.|
+||29|As a DG I want to be able to see a guide and/or documentation for the api.|
+|5|4|As a DG, I want to specify which data attributes I want to gather from a given road segment.|
+||26|As a DG I want to gather road segments in a given area.|
+||30|As a DP, I want a UI to input production data.|
 
 ### Non-functional requirements 
 | NFR #         | Description   |
