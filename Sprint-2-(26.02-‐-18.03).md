@@ -8,7 +8,16 @@ SPM meeting held 26th of February. Re-estimated [releaseplan](https://docs.googl
 Short demo will be held in meeting with customer 06.04.2018, focusing on the user story implemented (taking input from production data and storing this data).
 
 ### Sprint Retrospective: 
-In our Sprint retrospective held 16.03.2018 we discussed and came up with +?
+In our Sprint retrospective held 16.03.2018 we discussed what we felt had gone good, bad and possible improvements.
+
+#### What went well
+lol
+
+#### Could have gone better
+fork
+
+#### Ideas for improvement
+this is sick
 
 ### Improvement matrix
 |Action | Responsible   | Comment          |
