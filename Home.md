@@ -41,9 +41,27 @@ During our investigation of the initial description we found some problems.
 * Zeekit, Mowic and OpenRoute has some potential data. This is either confidential or has to be bought (exporting and information). Neither are the software manufacturers the owners of the data, it is the entreprenaurs (that has contracts with SVV). 
 * Still no data for GS-roads, the entreprenaurs are only collecting data for highways, since this is what their contract says. We will therefore have to use data from highways until new contracts are made and they have the data they actually want to display.
 
+We got some older data that SVV had instead so we could see the formatting and what fields they were gathering. This was exported to .geojson by Johan from SVV.
+
 In addition do this our customer requested a change in which map we used. We had originally planned to use Google Maps with React-google-maps libraries, however we were informed that such a solution would cost a lot of money since SVV is a governmental organisation. Google Maps are only free of charge for and small amount of daily users as well. It was requested that we used a map that SVV had made for the road networks in Norway. This map should be used with Leaflet for interaction, and we found a suitable react-framework called react-leaflet.
 
 Our solution would still be a website that displays a Map of roads in Trondheim and Norway, coloring roads based on the status on the given roads. This means there was small changes in what tools we were requested to use in our project, while the main goal were the same.
 
 ## Project description V3
-Backend API
+In a meeting about two weeks later, when we had requested that all participants in the meeting should go through and read our updated release plan (which we had previously sent without the request) we had major changes to our project.
+
+It is informed that SVV has multiple map solution, and another under development. This meant that if we provided another one it would never really be considered used anyway, and definitely not further developed since their own solution already are in Alpha.
+
+While the goal of the project remains the same, providing a tool to connect production data to road segments we have a new focus based on new information.
+* Roads are not segmented in segments that fits with such a system (to far segments would provide potential false information or increase complexity in the updating of information).
+* ?
+* ?
+
+Our new assignment is to produce a tool with easy access (we suggested an API and that was accepted) that SVV can use to make the final solution in the future.
+This API should provide functionality such as:
+* Segment the road into practical segments. We choose to have segments at 100m. Vegnett from NVDB.
+* Map-matching. This means that GPS coordinates gathered will not be the exact same for every time a road is maintained. Therefore we should match where the maintenance has been done with which segment it belongs to. This also includes roads where a bridge lies above another road (2 different segments, same GPS coordinates).
+* Include weather data with the segments. This data is provided by external APIs such as MET, SMHI or yr.no.
+* Generalizing this information so they have one tool for all the information instead of multiple different. A part of the assignment is therefore to determine the structure of the data and which parameters we find to be important for such a solution.
+
+With this major adjustment we also discussed with our customer that there would be no more changes to the assignment.
