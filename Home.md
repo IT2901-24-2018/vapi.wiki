@@ -53,9 +53,9 @@ In a meeting about two weeks later, when we had requested that all participants 
 It is informed that SVV has multiple map solution, and another under development. This meant that if we provided another one it would never really be considered used anyway, and definitely not further developed since their own solution already are in Alpha.
 
 While the goal of the project remains the same, providing a tool to connect production data to road segments we have a new focus based on new information.
-* Roads are not segmented in segments that fits with such a system (to far segments would provide potential false information or increase complexity in the updating of information).
-* ?
-* ?
+* Roads are not segmented in segments that fits with such a system (to far segments would provide potential false information or increase complexity in the update process of information).
+* No tools available are combining weather data, production data and the vegnett.
+* The format of data gathered and which parameters they collect are old and should maybe be improved.
 
 Our new assignment is to produce a tool with easy access (we suggested an API and that was accepted) that SVV can use to make the final solution in the future.
 This API should provide functionality such as:
