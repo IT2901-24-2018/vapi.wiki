@@ -37,6 +37,10 @@ After a discussion with the customer, we have reduced the task to:
 * GPS features 
 
 ## Project description V2
+During our investigation of the initial description we found some problems.
+* Zeekit, Mowic and OpenRoute has some potential data. This is either confidential or has to be bought (exporting and information). Neither are the software manufacturers the owners of the data, it is the entreprenaurs (that has contracts with SVV). 
+* Still no data for GS-roads, the entreprenaurs are only collecting data for highways, since this is what their contract says. Will therefore have to use data from highways until 
+
 Map solution, website
 
 ## Project description V3
