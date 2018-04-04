@@ -38,6 +38,7 @@ _____
 ||5|As a user, I want to plot a route to my destination and see information about the road conditions on that route.|
 ||6|As a user, I would like to provide feedback on a given road segment, in order to document shortcomings on my travel path.|
 ||9|As a user, I would like to show and hide feedback from other users.|
+||22|As a user, I want to be able to report technical issues with the application, so that they can be fixed in the future.|
 |3|11|As an admin, I would like a dashboard to digest and handle feedback information.|
 ||4|As a user, I want to see what kind of maintenance has been completed on a given road segment.|
 ||14|As a user, I would like to be able to see where I am on the map.|
