@@ -43,7 +43,7 @@ In our Sprint retrospective held 16.03.2018 we discussed what we felt had gone g
 ### Improvement matrix
 |Action | Responsible   | Comment          |
 |-------| :-------------: | ------------- |
-| Try to be more clear when discussing with our supervisor. Do not get irritated by misunderstandings.     |      Group, Supervisor        | - |
+| Try to be more clear when discussing with our supervisor. Do not get irritated by misunderstandings.     |      Group, Supervisor        | Mostly group, should be more understanding and clearer ourselves |
 | Rotate tasks in between members     |      Group        | All members wish to code, knowledge should be spread amongst all members |
 | Reduce "hour debt"     |      Group        | Debt shall be payed within two weeks |
 | Whip neighbour     |      Group        | If you see that someone does not work when it is not break, get them back in focus |
