@@ -37,6 +37,7 @@ After a discussion with the customer, we have reduced the task to:
 * GPS features 
 
 ## Project description V2
+Map solution, website
 
 ## Project description V3
-
+Backend API
