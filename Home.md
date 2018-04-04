@@ -39,9 +39,11 @@ After a discussion with the customer, we have reduced the task to:
 ## Project description V2
 During our investigation of the initial description we found some problems.
 * Zeekit, Mowic and OpenRoute has some potential data. This is either confidential or has to be bought (exporting and information). Neither are the software manufacturers the owners of the data, it is the entreprenaurs (that has contracts with SVV). 
-* Still no data for GS-roads, the entreprenaurs are only collecting data for highways, since this is what their contract says. Will therefore have to use data from highways until 
+* Still no data for GS-roads, the entreprenaurs are only collecting data for highways, since this is what their contract says. We will therefore have to use data from highways until new contracts are made and they have the data they actually want to display.
 
-Map solution, website
+In addition do this our customer requested a change in which map we used. We had originally planned to use Google Maps with React-google-maps libraries, however we were informed that such a solution would cost a lot of money since SVV is a governmental organisation. Google Maps are only free of charge for and small amount of daily users as well. It was requested that we used a map that SVV had made for the road networks in Norway. This map should be used with Leaflet for interaction, and we found a suitable react-framework called react-leaflet.
+
+Our solution would still be a website that displays a Map of roads in Trondheim and Norway, coloring roads based on the status on the given roads. This means there was small changes in what tools we were requested to use in our project, while the main goal were the same.
 
 ## Project description V3
 Backend API
