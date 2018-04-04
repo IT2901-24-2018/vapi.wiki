@@ -20,18 +20,12 @@ Our solution should fulfill both the functional and non-functional requirements 
 ### Non-functional requirements 
 | NFR #         | Description   |
 |:-------------:|-------------|
-| 1      | Use the design guidelines from the customer, staying consistent and giving it an SVV identity |
-| 2      | Access from both computers and phones. This could be realized by implementing it as a website. |
-| 3 | The resulting system should be easy to maintain and develop since it could continue development after the  end of our project. Therefore code should be commented and documented thoroughly.|
-|4|The solution should be scalable for availability and uptime. |
-|5|The solution should be based on renowned standards and technologies that are easy to document and use.|
-|6|The solution should implement already developed architecture/software components where we see fit. |
-|7|The solution should satisfy ["Forskrift om universell utforming av IKT-systemer"](https://lovdata.no/dokument/SF/forskrift/2013-06-21-732)|
-|8|The solution should have an acceptable responsiveness |
-|9|The solutions should be easily recovered and/or restarted if struck by error|
-|10|The solution should have a uniform technological foundation for all developers involved. |
-|11|The solution should strive for an availability of 99%. |
-
+| Security     | Standard database security and validation. |
+| Performance      | The performance needs to be good enough to be usable in the final product.  |
+| Usability      | Documentation needs to be thorough so developers can learn the system quickly.|
+| Testability       | Provide tests for testing the product. |
+| Maintainability and Scalability    | Should be simple to change data input to comply with new requirements. |
+| Documentation | It should be easy for users to understand and use our API when using our documentation |
 _____
 ## Initial requirements now obsolete
 ### Functional requirements 
