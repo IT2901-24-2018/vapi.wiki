@@ -25,6 +25,7 @@
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
     * [Testing intro](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
         * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
+        * [Python Unit tests](https://github.com/IT2901-24-2018/orm/wiki/python-unit-tests)
         * [Writing Django tests](https://github.com/IT2901-24-2018/orm/wiki/Writing-Django-tests)
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
     * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
