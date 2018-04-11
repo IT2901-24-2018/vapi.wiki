@@ -45,9 +45,9 @@ In our Sprint retrospective held 16.03.2018 we discussed what we felt had gone g
 |-------| :-------------: | ------------- |
 | Try to be more clear when discussing with our supervisor. Do not get irritated by misunderstandings.     |      Group, Supervisor        | Mostly group, should be more understanding and clearer ourselves |
 | Rotate tasks in between members     |      Group        | All members wish to code, knowledge should be spread amongst all members |
-| Reduce "hour debt"     |      Group        | Debt shall be payed within two weeks |
+| Reduce "hour debt"     |      Group        | Debt shall be paid within two weeks |
 | Whip neighbour     |      Group        | If you see that someone does not work when it is not break, get them back in focus |
-| Homework needs to be given further in advance     |      Group        | 48h in advance for every estimated hour of homework |
+| Homework needs to be given further in advance     |      Group        | There should at least be one work day between given assignment and due date. |
 
 ### Additional notes: 
 It is important to deliver the mid-term report before 18. march due to feedback from supervisor.
