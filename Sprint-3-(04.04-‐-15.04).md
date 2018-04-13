@@ -10,7 +10,7 @@ Short demo will be held during meeting with customer 16.04.2018, focusing on the
 ### Sprint Retrospective: 
 In our Sprint retrospective held 13.04.2018 we discussed what we felt had gone good, bad and possible improvements.
 
-What went well
+**What went well**
 * Better at breaks
 * Better focus and productivity
 * Better supervisor interaction
@@ -20,7 +20,7 @@ What went well
 * SPM was quick (but maybe not that precise?)
 * We delivered user story #25, #23 & #27
 
-Could have gone better
+**Could have gone better**
 * Carl + Embrik were stuck on a bug to long  
   * Testing earlier while developing
 * Story 23 planning, two approaches?
@@ -33,7 +33,7 @@ Could have gone better
 * Terje meeting was informative but a little embarrassing, what did we deliver lol
 * Story 25 remnants
 
-Ideas for improvement
+**Ideas for improvement**
 * Estimate with dependencies
 * Better story > task division
 * Stricter with cutting ?
