@@ -30,3 +30,5 @@ The data variable is on the format:
     ...
 ]
 ```
+
+The production data will be mapped to the road network. At this moment the map matching is very simple; it will map to the nearest road segment in the road network if it is within the search radius. production data points that don't map will be ignored and if none if the data points map a 400 Bad Request response will be returned.
