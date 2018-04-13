@@ -58,3 +58,4 @@ In our Sprint retrospective held 13.04.2018 we discussed what we felt had gone g
 | Be more pessimistic under sprint planning, we have not delivered on time yet.     |      Team        | We seem to be too optimistic about our pushed back tasks. #25 were estimated 2-3 days into sprint 3 but finalized at last day. |
 
 ### Additional notes: 
+Last feedback from supervisor are 26th April, report must be delivered Monday 23rd. 
