@@ -11,9 +11,10 @@ ID28: As a DP I want the API to support production data as input.
 *add format*
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
-* Multiple road segments within offset can be mapped randomly. Offset should be small enough to match the correct road but big enough to cover the margin of error of the GPS.
-* Multiple roads with same coordinates (bridge over road) can cause problems. Segment should know which road it previously belonged to and continue on the same segment when mapping.
+* Multiple road segments within offset will be mapped to the closest.
+* Multiple roads with same coordinates (bridge over road) can cause problems. This is not currently handled
 * We do not track which side of the road that are being maintained, both sides are one segment.
+* Production data is mapped on an individual basis, not as part of a sequence of data points. This leads to some inaccuracy and can result in some points in a sequence being incorrectly mapped to an adjacent road.
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
 * Old data are removed and new data added. If only a part of the segment are maintained the whole segment will still be deleted and updated.
