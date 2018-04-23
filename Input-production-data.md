@@ -14,7 +14,7 @@ The data variable is on the format:
 ```
 [
     {
-        "time": "YYYY-MM-DDThh:mm:ss",
+        "time": "YYYY-MM-DDTHH:MM:SS+HH:MM",
         "startlat": ddd.ddddddddddddd,
         "startlong": ddd.ddddddddddddd,
         "endlat": ddd.ddddddddddddd,
