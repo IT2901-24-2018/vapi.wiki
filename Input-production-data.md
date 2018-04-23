@@ -15,10 +15,10 @@ The data variable is on the format:
 [
     {
         "time": "YYYY-MM-DDTHH:MM:SS+HH:MM",
-        "startlat": ddd.ddddddddddddd,
-        "startlong": ddd.ddddddddddddd,
-        "endlat": ddd.ddddddddddddd,
-        "endlong": ddd.ddddddddddddd,
+        "startlat": <float>,
+        "startlong": <float>,
+        "endlat": <float>,
+        "endlong": <float>,
 
         # The fields below are optional
         "dry_spreader_active": <True/False>,
