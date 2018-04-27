@@ -23,7 +23,10 @@ ID24: As a user I want the system to check if new production data belongs to a r
 
 ____
 ID27: As a DG I want to be able to retreive the attributes of a given road segment.
-
+???
+____
+I28: As a DG, I would like to see weather data on a given road segment.
+* We fetch weatherdata for a whole city and not local areas ??
 
 ### Possible improvements that are not handled
 none
