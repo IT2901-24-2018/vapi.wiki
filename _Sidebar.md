@@ -35,3 +35,4 @@
     * [What to do when asbsent](https://github.com/IT2901-24-2018/orm/wiki/What-to-do-when-absent)
     * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
     * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
+    * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
