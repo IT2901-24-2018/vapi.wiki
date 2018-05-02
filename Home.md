@@ -1,4 +1,4 @@
-# Welcome to the BIT24 wiki!
+# Welcome to the VAPI wiki!
 
 ## Project description V1
 
