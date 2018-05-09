@@ -1,15 +1,10 @@
 This page will contain edge cases and limitations of our API to determine the possible improvements of the system.
 
 ### Edge cases for the user stories
-ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
-* Updating road network must be done manually. We do not detect new roads and add them automatically. 
-* You cannot add only one road. Refreshing the road network is needed. 
-* The fra_meter and til_meter fields on split segments are a bit imprecise. This is due to rounding up when calculating length. A segmented road may be 513 meters in length according to us when the real value is 511. Use vegref to double check if it is important.   
-____
-ID28: As a DP I want the API to support production data as input.
-* API supports datainput in JSON format.
-  - The structure and required fields are described in the API documentation page
-* **add format**
+ID8: As a DG, I would like to see weather data on a given road segment.
+* We get weatherdata for a whole municipality and not local areas such as Byåsen or Midtbyen.
+  - There are only to weather stations in Trondheim measuring rainfall.
+
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
 * Multiple road segments within offset will be mapped to the closest.
@@ -19,17 +14,28 @@ ID23: As a user of the system I want the production data to be correctly mapped 
 * With equal distance to two or more road segments, one of them is selected arbitrarily.
 * There is no handling of transitions from one segment to a different one.
 * Production data that we have used in our mapping are from highways, while the road network are for CP-roads. This can potential cause unexpected problems with mapping data for the correct road network that we do not have access to.
+
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
 * Old data are removed and new data added. If only a part of the segment are maintained the whole segment will still be deleted and updated.
 
 ____
+ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
+* Updating road network must be done manually. We do not detect new roads and add them automatically. 
+* You cannot add only one road. Refreshing the road network is needed. 
+* The fra_meter and til_meter fields on split segments are a bit imprecise. This is due to rounding up when calculating length. A segmented road may be 513 meters in length according to us when the real value is 511. Use vegref to double check if it is important.   
+
+____
 ID27: As a DG I want to be able to retreive the attributes of a given road segment.
 ???
+
 ____
-I28: As a DG, I would like to see weather data on a given road segment.
-* We get weatherdata for a whole municipality and not local areas such as Byåsen or Midtbyen.
-  - There are only to weather stations in Trondheim measuring rainfall.
+ID28: As a DP I want the API to support production data as input.
+* API supports datainput in JSON format.
+  - The structure and required fields are described in the API documentation page
+* **add format**
+
+____
 
 ### Possible improvements that are not handled
 none
