@@ -1,5 +1,5 @@
 # Contents
-* [Home](https://github.com/IT2901-24-2018/vapi/wiki/Homepage)
+* [Home](https://github.com/IT2901-24-2018/vapi/wiki)
 * [Project description](https://github.com/IT2901-24-2018/vapi/wiki/Project-description)
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
