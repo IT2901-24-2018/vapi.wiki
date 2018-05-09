@@ -1,20 +1,25 @@
 Links to all pages in this wiki
 # Product
 Links to pages regarding the product
+
+When starting to use our API you have to set it up, the process can be read about in the Getting Started page.
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
+
+Several functions available are described further under how to use.
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
     * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
+
+The different aspects of our system are described below, as a user you should also consider to read the API documentation.
 * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Road Segmenting](https://github.com/IT2901-24-2018/orm/wiki/Road-Segmenting)
     * [Road Network Fetching](https://github.com/IT2901-24-2018/orm/wiki/Road-Network-Fetching)
     * [Store Road Network](https://github.com/IT2901-24-2018/orm/wiki/Storing-the-road-network-in-the-database)
     * [Weather Data](https://github.com/IT2901-24-2018/vapi/wiki/Weather-Data)
+
+Our final product is far from flawless and therefore has several edge cases that are not handled. These should be consider handled for further development, and are therefore considered possible improvements.
 * [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
-* [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
-* FAQ
-    * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
-    * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
+
 * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
 
 # Process
@@ -28,7 +33,10 @@ Links to pages regarding the process
         * [Sprint 3 (04.04 ‐ 15.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-3-(04.04-%E2%80%90-15.04))
         * [Sprint 4 (16.04 ‐ 29.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-4-(16.04-%E2%80%90-29.04))
         * [Sprint 5 (30.04 ‐ 13.05)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-5-(30.04-%E2%80%90-13.05))
-    
+    * [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
+* FAQ
+    * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
+    * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
     * [How to document bugs](https://github.com/IT2901-24-2018/bit24/wiki/How-to-document-bugs)
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
