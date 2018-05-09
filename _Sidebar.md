@@ -2,18 +2,18 @@
 * [Home](https://github.com/IT2901-24-2018/vapi/wiki)
 * [Project description](https://github.com/IT2901-24-2018/vapi/wiki/Project-description)
 * Product related
-* [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
-* [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
+  * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
+  * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
     * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
-* [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
+  * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Road Segmenting](https://github.com/IT2901-24-2018/orm/wiki/Road-Segmenting)
     * [Road Network Fetching](https://github.com/IT2901-24-2018/orm/wiki/Road-Network-Fetching)
     * [Store Road Network](https://github.com/IT2901-24-2018/orm/wiki/Storing-the-road-network-in-the-database)
     * [Weather Data](https://github.com/IT2901-24-2018/vapi/wiki/Weather-Data)
-* [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
-* [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
-* FAQ
+  * [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
+  * [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
+  * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
 * Development process and guidelines
