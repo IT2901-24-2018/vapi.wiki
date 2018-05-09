@@ -8,7 +8,7 @@ ID25: As a DG I want the system to gather, update and segment the road network a
 ____
 ID28: As a DP I want the API to support production data as input.
 * API supports data in the given format
-*add format*
+**add format**
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
 * Multiple road segments within offset will be mapped to the closest.
@@ -17,6 +17,7 @@ ID23: As a user of the system I want the production data to be correctly mapped 
 * Production data is mapped on an individual basis, not as part of a sequence of data points. This leads to some inaccuracy and can result in some points in a sequence being incorrectly mapped to an adjacent road.
 * With equal distance to two or more road segments, one of them is selected arbitrarily.
 * There is no handling of transitions from one segment to a different one.
+* Production data that we have used in our mapping are from highways, while the road network are for CP-roads. This can potential cause problems with data for the correct road network.
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
 * Old data are removed and new data added. If only a part of the segment are maintained the whole segment will still be deleted and updated.
@@ -26,7 +27,8 @@ ID27: As a DG I want to be able to retreive the attributes of a given road segme
 ???
 ____
 I28: As a DG, I would like to see weather data on a given road segment.
-* We fetch weatherdata for a whole municipality and not local areas ??
+* We get weatherdata for a whole municipality and not local areas such as Byåsen or Midtbyen.
+  - There are only to weather stations in Trondheim measuring rainfall.
 
 ### Possible improvements that are not handled
 none
