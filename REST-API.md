@@ -1,5 +1,5 @@
 # Overview
-API root is located at /api/
+API root is located at /apps/api/
 
 Will return the API Root with links to the other endpoints of the api.
 # How to use
