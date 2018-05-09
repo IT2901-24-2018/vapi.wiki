@@ -41,9 +41,6 @@ Notes regarding our sprints can be read about in the next pages
 * [Sprint 4 (16.04 ‐ 29.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-4-(16.04-%E2%80%90-29.04))
 * [Sprint 5 (30.04 ‐ 13.05)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-5-(30.04-%E2%80%90-13.05))
 
-Different clarifications with the customer can be read about here.    
-* [Customer clarifications](https://github.com/IT2901-24-2018/bit24/wiki/Customer-clarifications)
-
 Frequently asked questions can be found here.
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
