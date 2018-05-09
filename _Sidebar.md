@@ -1,6 +1,7 @@
 # Contents
 * [Home](https://github.com/IT2901-24-2018/vapi/wiki)
 * [Project description](https://github.com/IT2901-24-2018/vapi/wiki/Project-description)
+Product related
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
     * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
@@ -15,7 +16,7 @@
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
-* Development process and guidelines
+Development process and guidelines
     * Sprints
         * [Sprint 0 (pre12.02)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-0-(pre-12.02))
         * [Sprint 1 (12.02 ‐ 25.02)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-1-(12.02-%E2%80%90-25.02))
