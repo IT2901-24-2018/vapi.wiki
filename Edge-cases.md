@@ -7,8 +7,9 @@ ID25: As a DG I want the system to gather, update and segment the road network a
 * The fra_meter and til_meter fields on split segments are a bit imprecise. This is due to rounding up when calculating length. A segmented road may be 513 meters in length according to us when the real value is 511. Use vegref to double check if it is important.   
 ____
 ID28: As a DP I want the API to support production data as input.
-* API supports data in the given format
-**add format**
+* API supports datainput in JSON format.
+  - The structure and required fields are described in the API documentation page
+* **add format**
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
 * Multiple road segments within offset will be mapped to the closest.
