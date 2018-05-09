@@ -1,7 +1,5 @@
-Links to all pages in this wiki
+This homepage describes the different pages in this project wiki.
 # Product
-Links to pages regarding the product
-
 When starting to use our API you have to set it up, the process can be read about in the Getting Started page.
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 
