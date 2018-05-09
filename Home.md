@@ -1,7 +1,6 @@
 Links to all pages in this wiki
-
-# Contents
-* [Home](https://github.com/IT2901-24-2018/bit24/wiki)
+# Product
+Links to pages regarding the product
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
     * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
@@ -16,6 +15,11 @@ Links to all pages in this wiki
 * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
     * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
+* [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
+
+# Process
+Links to pages regarding the process
+
 * Development process and guidelines
     * Sprints
         * [Sprint 0 (pre12.02)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-0-(pre-12.02))
@@ -24,7 +28,7 @@ Links to all pages in this wiki
         * [Sprint 3 (04.04 ‐ 15.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-3-(04.04-%E2%80%90-15.04))
         * [Sprint 4 (16.04 ‐ 29.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-4-(16.04-%E2%80%90-29.04))
         * [Sprint 5 (30.04 ‐ 13.05)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-5-(30.04-%E2%80%90-13.05))
-    * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
+    
     * [How to document bugs](https://github.com/IT2901-24-2018/bit24/wiki/How-to-document-bugs)
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
