@@ -58,3 +58,5 @@ This is how we have been testing during our project
 Descriptions of how our project boards are structured are found here.    
 * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
     * [What to do when asbsent](https://github.com/IT2901-24-2018/orm/wiki/What-to-do-when-absent)
+
+[Development process](https://github.com/IT2901-24-2018/vapi/wiki/Development-process)
