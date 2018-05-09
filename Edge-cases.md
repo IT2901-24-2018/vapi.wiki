@@ -17,7 +17,7 @@ ID23: As a user of the system I want the production data to be correctly mapped 
 * Production data is mapped on an individual basis, not as part of a sequence of data points. This leads to some inaccuracy and can result in some points in a sequence being incorrectly mapped to an adjacent road.
 * With equal distance to two or more road segments, one of them is selected arbitrarily.
 * There is no handling of transitions from one segment to a different one.
-* Production data that we have used in our mapping are from highways, while the road network are for CP-roads. This can potential cause problems with data for the correct road network.
+* Production data that we have used in our mapping are from highways, while the road network are for CP-roads. This can potential cause unexpected problems with mapping data for the correct road network that we do not have access to.
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
 * Old data are removed and new data added. If only a part of the segment are maintained the whole segment will still be deleted and updated.
