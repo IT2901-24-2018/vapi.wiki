@@ -22,6 +22,14 @@ Our final product is far from flawless and therefore has several edge cases that
 
 * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
 
+We have used several tools to help us with our solution, they can be read about here.
+* [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
+* [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
+* [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
+
+In our initial solution, we were suppose to make a map. While this is scrapped we still have provided some information that might be relevant for further development here. Please notice that this was scrapped due to being redundant with another map solution in beta that the NPRA are developing.
+* [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
+
 # Process
 Links to pages regarding the process
 
@@ -45,8 +53,4 @@ Links to pages regarding the process
         * [Python Unit tests](https://github.com/IT2901-24-2018/orm/wiki/python-unit-tests)
         * [Writing Django tests](https://github.com/IT2901-24-2018/orm/wiki/Writing-Django-tests)
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
-    * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
     * [What to do when asbsent](https://github.com/IT2901-24-2018/orm/wiki/What-to-do-when-absent)
-    * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
-    * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
-    * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
