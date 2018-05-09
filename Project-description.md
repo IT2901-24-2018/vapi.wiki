@@ -1,6 +1,6 @@
 # Welcome to the VAPI wiki!
 
-## Project description V1
+## Initial Project Description
 
 ### This is the project proposal for our group, 24, in norwegian:
 
@@ -36,7 +36,7 @@ After a discussion with the customer, we have reduced the task to:
 * Admin functionalities
 * GPS features 
 
-## Project description V2
+## Second Project Description
 During our investigation of the initial description we found some problems.
 * Zeekit, Mowic and OpenRoute has some potential data. This is either confidential or has to be bought (exporting and information). Neither are the software manufacturers the owners of the data, it is the entreprenaurs (that has contracts with SVV). 
 * Still no data for GS-roads, the entreprenaurs are only collecting data for highways, since this is what their contract says. We will therefore have to use data from highways until new contracts are made and they have the data they actually want to display.
@@ -47,7 +47,7 @@ In addition do this our customer requested a change in which map we used. We had
 
 Our solution would still be a website that displays a Map of roads in Trondheim and Norway, coloring roads based on the status on the given roads. This means there was small changes in what tools we were requested to use in our project, while the main goal were the same.
 
-## Project description V3
+## Final Project Description
 In a meeting about two weeks later, when we had requested that all participants in the meeting should go through and read our updated release plan (which we had previously sent without the request) we had major changes to our project.
 
 It is informed that SVV has multiple map solution, and another under development. This meant that if we provided another one it would never really be considered used anyway, and definitely not further developed since their own solution already are in Alpha.
