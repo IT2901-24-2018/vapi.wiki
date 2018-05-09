@@ -1,4 +1,4 @@
-# How to use the MET API
+# How to use the MET API (Redundant)
 
 We are going to use a simple form of forecasting the weather to inform/warn about the road conditions. The MET API are providing this feature for this project, and bellow is an explanation/tutorial of how to use the different API's.
 
