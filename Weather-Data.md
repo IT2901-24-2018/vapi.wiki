@@ -10,7 +10,7 @@ Possible improvements:
 2. Optimalization. Speed etc   
 
 
-**We did not go for this solution. May be used for inspiration at a later date.**
+**We did not go for the solution below. May be used for inspiration at a later date.**
 
 Weather data is collected from [Frost](https://frost.met.no/), an API made my the [The Norwegian Meteorological Institute](https://www.met.no/en). This allows us to collect weather data from weather stations around Norway and match them to our road segments. The process is as follows:
 
