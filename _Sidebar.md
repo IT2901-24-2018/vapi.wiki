@@ -25,14 +25,17 @@
         * [Sprint 3 (04.04 ‐ 15.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-3-(04.04-%E2%80%90-15.04))
         * [Sprint 4 (16.04 ‐ 29.04)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-4-(16.04-%E2%80%90-29.04))
         * [Sprint 5 (30.04 ‐ 13.05)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-5-(30.04-%E2%80%90-13.05))
+
     * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
     * [How to document bugs](https://github.com/IT2901-24-2018/bit24/wiki/How-to-document-bugs)
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
+
     * [Testing intro](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
         * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
         * [Python Unit tests](https://github.com/IT2901-24-2018/orm/wiki/python-unit-tests)
         * [Writing Django tests](https://github.com/IT2901-24-2018/orm/wiki/Writing-Django-tests)
+
     * [Project boards](https://github.com/IT2901-24-2018/bit24/wiki/How-we-use-project-boards)
 
 * Old notes
