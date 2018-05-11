@@ -25,13 +25,17 @@ Our final product is far from flawless and therefore has several edge cases that
 * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
 
 We have used several tools to help us with our solution, they can be read about here.
-* [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
+
 * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
 * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
+
+# Unused tools and resources 
 
 In our initial solution, we were suppose to make a map. While this is scrapped we still have provided some information that might be relevant for further development here. Please notice that this was scrapped due to being redundant with another map solution in beta that the NPRA are developing.
 * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
 
+We also have some unused tools that has been influential
+* [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
 
 # Development process
 To see documentation about our work methods and more, see [this](https://github.com/IT2901-24-2018/vapi/wiki/Development-process) subwiki.
