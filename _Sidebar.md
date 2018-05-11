@@ -43,3 +43,4 @@
     * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
     * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
+    * [Old requirements](https://github.com/IT2901-24-2018/vapi/wiki/Initial-requirements-now-obsolete)
