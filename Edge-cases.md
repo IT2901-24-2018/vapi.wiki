@@ -42,4 +42,7 @@ ID28: As a DP I want the API to support production data as input.
 ____
 
 ### Possible improvements that are not handled
-none
+* Production data
+  * Setting a constraint on the material_type_code, dry_spreader_active and wet_spreader_active so that if either of the spreaders are True the material_type_code cannot be Null. Also maybe if none of the spreaders are active the material code has to be Null.
+  * Mapping to segments:
+   * The sequence of data is not treated as a sequence. One could include the best segments of the previous and next data in the evaluation.
