@@ -33,4 +33,5 @@ In our initial solution, we were suppose to make a map. While this is scrapped w
 * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
 
 
-# [Development process](https://github.com/IT2901-24-2018/vapi/wiki/Development-process)
+# Development process
+To see documentation about our work methods and more, see [this](https://github.com/IT2901-24-2018/vapi/wiki/Development-process) subwiki.
