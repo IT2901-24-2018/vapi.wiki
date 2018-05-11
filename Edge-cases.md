@@ -8,16 +8,20 @@ ID8: As a DG, I would like to see weather data on a given road segment.
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
 * Multiple road segments within offset will be mapped to the closest.
-* Multiple roads with same coordinates (bridge over road) can cause problems. This is not currently handled
+* ~~Multiple roads with same coordinates (bridge over road) can cause problems.~~
+  * If production data and a road segment crosses at 90 degree angle +- 30 degrees or so it _should_ be ignored. There might be unknown edge cases.
 * We do not track which side of the road that are being maintained, both sides are one segment.
 * Production data is mapped on an individual basis, not as part of a sequence of data points. This leads to some inaccuracy and can result in some points in a sequence being incorrectly mapped to an adjacent road.
-* With equal distance to two or more road segments, one of them is selected arbitrarily.
+* ~~With equal distance to two or more road segments, one of them is selected arbitrarily.~~
+  * The most parallel road segment will be selected.
 * There is no handling of transitions from one segment to a different one.
-* Production data that we have used in our mapping are from highways, while the road network are for CP-roads. This can potential cause unexpected problems with mapping data for the correct road network that we do not have access to.
+  * For now it maps the one of them that is a better candidate, or none.
+* Production data that we have used in our mapping are from normal roads, while the road network are for CP-roads. This can potential cause unexpected problems with mapping data for the correct road network that we do not have access to.
+* If production data and a segment does not overlap, the check for parallelity is probably not as accurate.
 
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
-* Old data are removed and new data added. If only a part of the segment are maintained the whole segment will still be deleted and updated.
+* Old data are removed and new data added. If only a part of the segment are maintained the production data for the whole segment will still be deleted and updated.
 
 ____
 ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
