@@ -22,11 +22,16 @@ Due to changes during the project, some user stories are outdated (mentioned bel
 ### Non-functional requirements 
 | NFR #         | Description   |
 |:-------------:|-------------|
-| Security     | Standard database security and validation. |
-| Performance      | The performance needs to be good enough to be usable in the final product.  |
-| Usability      | Documentation needs to be thorough so developers can learn the system quickly.|
 | Testability       | Provide tests for testing the product. |
-| Maintainability and Scalability    | Should be simple to change data input to comply with new requirements. |
 | Documentation | It should be easy for users to understand and use our API when using our documentation |
 | Extensibility | White-box extensibility, NPRA want the ability to edit the source code for further extensions. |
 
+## Further development
+
+### Non-functional requirements 
+| NFR #         | Description   |
+|:-------------:|-------------|
+| Security     | Standard database security and validation. |
+| Performance      | The performance needs to be good enough to be usable in the final product.  |
+| Usability      | Documentation needs to be thorough so developers can learn the system quickly.|
+| Maintainability and Scalability    | Should be simple to change data input to comply with new requirements. |
