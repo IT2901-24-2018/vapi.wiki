@@ -3,7 +3,7 @@ This homepage describes the different pages in this project wiki.
 Here you can read about the different changes in our project scope.
 * [Project description](https://github.com/IT2901-24-2018/vapi/wiki/Project-description)
 
-# Product
+## Product
 When starting to use our API you have to set it up, the process can be read about in the Getting Started page.
 * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
 
@@ -29,7 +29,7 @@ We have used several tools to help us with our solution, they can be read about 
 * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
 * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
 
-# Unused tools and resources 
+### Unused tools and resources 
 
 In our initial solution, we were suppose to make a map. While this is scrapped we still have provided some information that might be relevant for further development here. Please notice that this was scrapped due to being redundant with another map solution in beta that the NPRA are developing.
 * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
@@ -41,5 +41,5 @@ Our data was exported from DAU to GEOJSON, and we did some research with the ini
 We also have some unused tools that have been influential
 * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
 
-# Development process
+## Development process
 To see documentation about our work methods and more, see [this](https://github.com/IT2901-24-2018/vapi/wiki/Development-process) subwiki.
