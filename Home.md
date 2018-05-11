@@ -22,6 +22,7 @@ The different aspects of our system are described below, as a user you should al
 Our final product is far from flawless and therefore has several edge cases that are not handled. These should be consider handled for further development, and are therefore considered possible improvements.
 * [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
 
+We will also go through our requirements implemented, and potential requirements for further development.
 * [Functional and non-functional requirements](https://github.com/IT2901-24-2018/bit24/wiki/Functional-and-non-functional-requirements)
 
 We have used several tools to help us with our solution, they can be read about here.
