@@ -4,7 +4,6 @@
 * Product related
   * [Getting started](https://github.com/IT2901-24-2018/bit24/wiki/Getting-started)
   * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
-    * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
   * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Road Segmenting](https://github.com/IT2901-24-2018/orm/wiki/Road-Segmenting)
