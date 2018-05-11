@@ -1,5 +1,7 @@
 # Welcome to the VAPI wiki!
 
+We have had multiple scope changes during our project, and we will go through all of them here. If you only care about the final description, you should scroll to the bottom of this page.
+
 ## Initial Project Description
 
 ### This is the project proposal for our group, 24, in norwegian:
