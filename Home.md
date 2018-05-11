@@ -32,7 +32,8 @@ We have used several tools to help us with our solution, they can be read about 
 
 In our initial solution, we were suppose to make a map. While this is scrapped we still have provided some information that might be relevant for further development here. Please notice that this was scrapped due to being redundant with another map solution in beta that the NPRA are developing.
 * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
-
+With this solution we had other requirements that can be seen here.
+* [Old requirements](https://github.com/IT2901-24-2018/vapi/wiki/Initial-requirements-now-obsolete)
 Our data was exported from DAU to GEOJSON, and we did some research with the initial data.
 * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
 
