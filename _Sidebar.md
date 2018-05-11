@@ -15,7 +15,7 @@
 
   * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
-    * [Operational](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-Operational)
+
 * Development process and guidelines
     * Sprints
         * [Sprint 0 (pre12.02)](https://github.com/IT2901-24-2018/orm/wiki/Sprint-0-(pre-12.02))
