@@ -13,7 +13,6 @@ Several functions available are described further under how to use.
 
 The different aspects of our system are described below, as a user you should also consider to read the API documentation.
 * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
-    * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Road Segmenting](https://github.com/IT2901-24-2018/orm/wiki/Road-Segmenting)
     * [Road Network Fetching](https://github.com/IT2901-24-2018/orm/wiki/Road-Network-Fetching)
     * [Store Road Network](https://github.com/IT2901-24-2018/orm/wiki/Storing-the-road-network-in-the-database)
@@ -33,6 +32,9 @@ We have used several tools to help us with our solution, they can be read about 
 
 In our initial solution, we were suppose to make a map. While this is scrapped we still have provided some information that might be relevant for further development here. Please notice that this was scrapped due to being redundant with another map solution in beta that the NPRA are developing.
 * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
+
+Our data was exported from DAU to GEOJSON, and we did some research with the initial data.
+* [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
 
 We also have some unused tools that have been influential
 * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
