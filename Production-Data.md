@@ -6,11 +6,11 @@ Production data is connected to a road segment by a foreign key to the road segm
 ```
 [
     {
-        "time": "YYYY-MM-DDThh:mm:ss+hh:mm",
-        "startlat": <latitude>,
-        "startlong": <longditude>,
-        "endlat": <latitude>,
-        "endlong": <longditude>,
+        "time": "YYYY-MM-DDTHH:MM:SS+HH:MM",
+        "startlat": <float>,
+        "startlong": <float>,
+        "endlat": <float>,
+        "endlong": <float>,
 
         # The fields below are optional
         "dry_spreader_active": <True/False>,
