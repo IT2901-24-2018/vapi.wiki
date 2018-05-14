@@ -4,6 +4,8 @@ This page will contain edge cases and limitations of our API to determine the po
 ID8: As a DG, I would like to see weather data on a given road segment.
 * We get weatherdata for a whole municipality and not local areas such as Byåsen or Midtbyen.
   - There are only to weather stations in Trondheim measuring rainfall.
+  -Problem can be solved by using a linestring to determine a geographical area and map weather accordingly. 
+  - Using historical data may be the best way to go and remove weather from the API part and handle it front-end. 
 
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
