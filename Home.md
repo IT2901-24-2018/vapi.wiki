@@ -9,7 +9,6 @@ When starting to use our API you have to set it up, the process can be read abou
 
 Several functions available are described further under how to use.
 * [How to use](https://github.com/IT2901-24-2018/bit24/wiki/How-to-use)
-    * [Input production data](https://github.com/IT2901-24-2018/orm/wiki/Input-production-data)
 
 The different aspects of our system are described below, as a user you should also consider to read the API documentation.
 * [How it works](https://github.com/IT2901-24-2018/bit24/wiki/How-it-works)
