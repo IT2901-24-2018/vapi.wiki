@@ -6,6 +6,8 @@ ID8: As a DG, I would like to see weather data on a given road segment.
   - There are only to weather stations in Trondheim measuring rainfall.
   -Problem can be solved by using a linestring to determine a geographical area and map weather accordingly. 
   - Using historical data may be the best way to go and remove weather from the API part and handle it front-end. 
+* Weather may be inaccurate. Only handle weather from a 24 hour period. Weather accuracy improves with faster updates. 
+* No way to track if the precipitation is snow, rain or similar. Only track mm and the degrees. 
 
 ____
 ID23: As a user of the system I want the production data to be correctly mapped to a road segment.
