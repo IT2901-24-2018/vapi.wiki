@@ -9,7 +9,7 @@
     * [Road Network Fetching](https://github.com/IT2901-24-2018/orm/wiki/Road-Network-Fetching)
     * [Store Road Network](https://github.com/IT2901-24-2018/orm/wiki/Storing-the-road-network-in-the-database)
     * [Weather Data](https://github.com/IT2901-24-2018/vapi/wiki/Weather-Data)
-  * [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
+  * [dge cases and possible improvements](https://github.com/IT2901-24-2018/vapi/wiki/Edge-cases-and-possible-improvements)
   * Tools 
     * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
   * FAQ
