@@ -9,13 +9,4 @@ We held a acceptance test with our customer the 9th of May were we went through 
 
 ### Sprint Retrospective: 
 
-### Improvement matrix
-|Action | Responsible   | Comment          |
-|-------| :-------------: | ------------- |
-| -     |      -        | - |
-| -     |      -        | - |
-| -     |      -        | - |
-| -     |      -        | - |
-| -     |      -        | - |
-
 ### Additional notes: 
