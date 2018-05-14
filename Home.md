@@ -1,3 +1,5 @@
+Welcome to the Vapi Wiki! Here you can find bonus information regarding the product and our process. As Vapi was made for a process-focused course, many of the pages will be irrelevant for further development. We also have an archive of old notes that were either outdated, made obsolete by product scope changes, or just plain notes we didn't end up using. Several of our pages (like those on testing in Python and Django) were made to give us as novice developers a home to find tips on how to develop for Vapi.
+
 This homepage describes the different pages in this project wiki.
 
 Here you can read about the different changes in our project scope.
