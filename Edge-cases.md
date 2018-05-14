@@ -30,12 +30,12 @@ ID24: As a user I want the system to check if new production data belongs to a r
 ____
 ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
 * Updating road network must be done manually. We do not detect new roads and add them automatically. 
-* ~~You cannot add only one road. Refreshing the road network is needed. 
+* ~~You cannot add only one road. Refreshing the road network is needed.~~
 * The fra_meter and til_meter fields on split segments are a bit imprecise. This is due to rounding up when calculating length. A segmented road may be 513 meters in length according to us when the real value is 511. Use vegref to double check if it is important.   
 
 ____
 ID27: As a DG I want to be able to retreive the attributes of a given road segment.
-* ~~???
+* ~~???~~
 - Not a problem anymore.
 
 ____
