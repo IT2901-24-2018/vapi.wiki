@@ -26,6 +26,8 @@ ID23: As a user of the system I want the production data to be correctly mapped 
 ____
 ID24: As a user I want the system to check if new production data belongs to a road with already existing production data.
 * Old data are removed and new data added. If only a part of the segment are maintained the production data for the whole segment will still be deleted and updated.
+* If production data older than the current data is inputted, it will be ignored.
+* If the production data is from the same time period as the current data on a segment, it will be added. This means one could insert the same data over and over and the system would accept it.
 
 ____
 ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
