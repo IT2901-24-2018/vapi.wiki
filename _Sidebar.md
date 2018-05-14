@@ -11,7 +11,6 @@
     * [Weather Data](https://github.com/IT2901-24-2018/vapi/wiki/Weather-Data)
   * [Possible improvements](https://github.com/IT2901-24-2018/orm/wiki/Edge-cases)
   * Tools 
-    * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
     * [Install QGIS](https://github.com/IT2901-24-2018/vapi/wiki/Install-QGIS)
   * FAQ
     * [General](https://github.com/IT2901-24-2018/bit24/wiki/FAQ:-General)
@@ -43,5 +42,6 @@
     * [MET API](https://github.com/IT2901-24-2018/orm/wiki/MET-API)
     * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
+    * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
     * [Old requirements](https://github.com/IT2901-24-2018/vapi/wiki/Initial-requirements-now-obsolete)
     * [React Testing](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
