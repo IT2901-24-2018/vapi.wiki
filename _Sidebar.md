@@ -31,7 +31,7 @@
         * [Issue template](https://github.com/IT2901-24-2018/bit24/wiki/Issue-template)
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
 
-    * [Testing intro](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
+    * Testing
         * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
         * [Python Unit tests](https://github.com/IT2901-24-2018/orm/wiki/python-unit-tests)
         * [Writing Django tests](https://github.com/IT2901-24-2018/orm/wiki/Writing-Django-tests)
@@ -44,3 +44,4 @@
     * [Map & Leaflet](https://github.com/IT2901-24-2018/orm/wiki/Map-&-Leaflet-documentation)
     * [DAU format](https://github.com/IT2901-24-2018/orm/wiki/DAU-format)
     * [Old requirements](https://github.com/IT2901-24-2018/vapi/wiki/Initial-requirements-now-obsolete)
+    * [React Testing](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
