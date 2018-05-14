@@ -30,18 +30,18 @@ ID24: As a user I want the system to check if new production data belongs to a r
 ____
 ID25: As a DG I want the system to gather, update and segment the road network and store it in the database.
 * Updating road network must be done manually. We do not detect new roads and add them automatically. 
-* You cannot add only one road. Refreshing the road network is needed. 
+* ~~You cannot add only one road. Refreshing the road network is needed. 
 * The fra_meter and til_meter fields on split segments are a bit imprecise. This is due to rounding up when calculating length. A segmented road may be 513 meters in length according to us when the real value is 511. Use vegref to double check if it is important.   
 
 ____
 ID27: As a DG I want to be able to retreive the attributes of a given road segment.
-???
+* ~~???
+- Not a problem anymore.
 
 ____
 ID28: As a DP I want the API to support production data as input.
 * API supports datainput in JSON format.
   - The structure and required fields are described in the API documentation page
-* **add format**
 
 ____
 
@@ -50,3 +50,4 @@ ____
   * Setting a constraint on the material_type_code, dry_spreader_active and wet_spreader_active so that if either of the spreaders are True the material_type_code cannot be Null. Also if none of the spreaders are active the material code has to be Null.
   * Mapping to segments:
     * The sequence of data is not treated as a sequence. The entries are mapped independently, but could take the best segments of their previous and next entries into count when mapping.
+***
