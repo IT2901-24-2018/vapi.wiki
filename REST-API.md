@@ -51,19 +51,6 @@ r = requests.post('url', json=list_of_data, auth=('username', 'password'))
 print(r.status_code, r.text)
 ```
 
-# Planned features
-
-## Endpoints
-
-### In progress
-
-#### POST road network
-`/api/roadnetwork/`
-
-### Later
-- Retrieve road status for a given geographic area. How long since last time the road stretch was maintained and how much snow since last maintenance etc. (To be used for showing status on map.)
-- Retrieve a road segment.
-
 # How to
 
 ## Make test for db model
