@@ -17,41 +17,27 @@ You can also run `example_create_test_prod_data.py` to simulate production data 
 
 `python /vapi/apps/data/example_create_test_prod_data.py`
 
-## Other make commands
+## Makefile commands
 
-`sudo make start`
+Default is the first command defined in the `Makefile`, and as such will be run by simply running `make`
 
-Generally speaking, you will only need to build your containers when updating the Docker configurations, or new dependencies have been added. For general use, `sudo make start` will be faster and sufficient.
+| Target | Command | Description |
+| --- | --- | --- |
+| default | build start | Both builds and starts the containers. |
+| build | docker-compose build | Builds the containers. |
+| start | docker-compose up | Starts the server. |
+| down | docker-compose down | Tears down the containers, handy for clearing out the database. |
+| stop | docker-compose stop | Stops your containers if they're already running mode. |
+| restart | stop start | Stops and starts (restart) your containers. |
+| migrate |	docker-compose run --rm django python manage.py migrate | Applies existing migrations to the database |
+| migrations | docker-compose run --rm django python manage.py makemigrations | Creates new migrations based on changes made to models. |
+| superuser | docker-compose run --rm django python manage.py createsuperuser | Initiates Django superuser creation. |
+| psql | 	docker-compose exec -u postgres postgres psql | Starts a psql shell, handy for manually interacting with the database. |
+| test | test-only lint-only | Runs our linting and tests. We advice you to run this before pushing your code to Github, to ensure your code will pass our Travis CI build. |
+| lint-only | docker-compose run --rm django flake8 apps/ <br/> docker-compose run --rm django isort -c | Only runs linting (flake8 and isort) |
+| test-only | docker-compose run --rm django py.test --cov-config=setup.cfg --cov=apps | Only runs our own tests |
 
-`sudo make test`
 
-This will run our tests and lint the backend locally. We advice you to run this before pushing your code to Github, to ensure your code will pass our [Travis CI](https://travis-ci.org) build.
-
-`sudo make migrations`
-
-This will run `python manage.py makemigrations`, creating new migrations based on changes made to models.
-
-`sudo make shell`
-
-This will start up a Django shell within the container.
-
-## Other other make commands
-
-`sudo make build`
-
-This will build the containers.
-
-`sudo make stop`
-
-This will stop your containers if they're running in detached mode.
-
-`sudo make restart`
-
-This will stop and start (restart) your containers if they're running in detached mode.
-
-`sudo make status`
-
-This will display the status of your containers.
 
 ## Input production data 
 An example is provided in backend/data/example_create_test_prod_data.py
