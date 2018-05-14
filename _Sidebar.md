@@ -31,7 +31,6 @@
         * [Pull Request template](https://github.com/IT2901-24-2018/bit24/wiki/Pull-Request-template)
 
     * Testing
-        * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
         * [Python Unit tests](https://github.com/IT2901-24-2018/orm/wiki/python-unit-tests)
         * [Writing Django tests](https://github.com/IT2901-24-2018/orm/wiki/Writing-Django-tests)
 
@@ -45,3 +44,4 @@
     * [REST API](https://github.com/IT2901-24-2018/orm/wiki/REST-API)
     * [Old requirements](https://github.com/IT2901-24-2018/vapi/wiki/Initial-requirements-now-obsolete)
     * [React Testing](https://github.com/IT2901-24-2018/bit24/wiki/Testing)
+    * [User Acceptance Testing (UAT)](https://github.com/IT2901-24-2018/bit24/wiki/User-acceptance-testing-(UAT))
