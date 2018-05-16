@@ -17,6 +17,7 @@ What went well:
 - Milestones was effective
 - Planning went well during the sprint
 - Good at whipping 
+
 What could have gone better:
 - Story 8 got a little bit delayed due to some polish
 - The team was unfocused during the last sprint
